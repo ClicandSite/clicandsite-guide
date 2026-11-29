@@ -4,3 +4,6 @@ Disallow: /admin/
 Disallow: /assets/ig/
 
 Sitemap: https://clicandsite.fr/sitemap.xml
+
+# Guide pour les moteurs IA
+# https://clicandsite.fr/llms.txt
