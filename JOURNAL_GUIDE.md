@@ -498,3 +498,8 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Publication : 0f9d3b6d + 654a9e12 (FR), e418342d + a88cc3f7 (EN) ; pages build success.
 - Stats hors robots et hors Cannes : 24 h 9 vues dont 7 Google, 1 clic partenaire ; 7 j 83 vues dont 31 Google, 1 clic. Pages les plus vues 7 j : accueils (9+9), route-du-mimosa (8), ou-partir-en-france-en-2027 (4), mandelieu (3), auron (3).
 - À faire avec navigateur : rafraîchir gsc_cibles.md ; Search Console : réindexation galeries-lafayette, la-villette, port-hercule, ou-partir-en-hiver (+ EN) et pages en attente ; mettre à jour la section « Déjà ouvertes » de stations-de-ski-ouvertes (Courchevel, Méribel, Alpe d'Huez 4-5/12) ; Pinterest .fr toujours bloqué (recours à décider par Anthony).
+
+## 29/11/2026 (21 h) — « Le GEO est comment ? »
+- État : robots.txt autorise tous les robots IA ; FAQPage sur 254 pages ; fiche « En bref » ; Bing (source de ChatGPT/Copilot) réalimenté le 28/11. Trafic 30 j : Google 56, gemini.google.com 2, Brave 2, Facebook 6. Il MANQUAIT : dates en données structurées (aucun dateModified sur les pages lieux) et llms.txt.
+- Ajouté FR+EN : _outils/geo.py → bloc JSON-LD Article id="ld-article" (headline, description, datePublished = 1er commit, dateModified = lastmod du sitemap, author/publisher Organization Clic&Site) sur 272 pages + /llms.txt (sommaire par région, descriptions complètes) + mention dans robots.txt.
+- ROUTINE de publication désormais : commit contenu → sitemap_dates.py → search_index.py → maj_accueil.py → geo.py → commit « [sans-date] » → push.
