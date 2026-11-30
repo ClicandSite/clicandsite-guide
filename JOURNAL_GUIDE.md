@@ -503,3 +503,17 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - État : robots.txt autorise tous les robots IA ; FAQPage sur 254 pages ; fiche « En bref » ; Bing (source de ChatGPT/Copilot) réalimenté le 28/11. Trafic 30 j : Google 56, gemini.google.com 2, Brave 2, Facebook 6. Il MANQUAIT : dates en données structurées (aucun dateModified sur les pages lieux) et llms.txt.
 - Ajouté FR+EN : _outils/geo.py → bloc JSON-LD Article id="ld-article" (headline, description, datePublished = 1er commit, dateModified = lastmod du sitemap, author/publisher Organization Clic&Site) sur 272 pages + /llms.txt (sommaire par région, descriptions complètes) + mention dans robots.txt.
 - ROUTINE de publication désormais : commit contenu → sitemap_dates.py → search_index.py → maj_accueil.py → geo.py → commit « [sans-date] » → push.
+
+## 30/11/2026 (nuit) — routine automatique
+- Clones en HEAD détaché + superficiels → checkout -B main origin/main, fetch --unshallow avant sitemap.
+- controle.py : 0 erreur FR et EN (14 avertissements chacun, connus).
+- Pages proches de la 1re page (script guide_gen/generateur/seo_1130n.py), « Mis à jour le 30 novembre 2026 » :
+  - lascaux FR+EN (EN « lascaux iv tickets » 27) : titre « billets 23 €, réservation et horaires 2026 », FAQ « Comment réserver un billet pour Lascaux IV ? » ; tarifs 23/22/15 € reconfirmés (fiches Dordogne-Périgord Tourisme et OT Sarlat lues le 30/11 ; onglet « Tarifs 2027 » vide → pas encore publiés).
+  - baux-de-provence FR+EN (EN « expo venise baux de provence » 9) : FAQ « L'exposition Venise est-elle encore aux Carrières des Lumières ? » → non, « Venise, la Sérénissime » = 4/03/2022-2/01/2023 (frequence-sud.fr) ; titre Picasso et Frida Kahlo jusqu'au 3/01/2027. À FAIRE en janvier : exposition 2027 des Carrières (non annoncée trouvée).
+  - auvers-sur-oise FR+EN (EN « is a day trip to auvers-sur-oise from paris worth it » 9,5) : titre « Day Trip from Paris » / « depuis Paris : la journée Van Gogh », FAQ.
+  - canal-saint-martin FR+EN (« canal saint martin terrasse » 23,5 ; EN « walking tour … in english » 9,5) : titre « écluses, terrasses et croisière » / « Walk… Cafés and Cruise », FAQ terrasses (FR) et « How do you walk the Canal Saint-Martin? » (EN). Faits repris de la page.
+- Saison : réveillon de Nice — nice.fr (page Noël à Nice lue le 30/11) : aucun programme de soirée du 31/12 (village de Noël 12 h-19 h le 31) → inchangé. Carnaval : tarifs tribunes 2027 toujours attendus (janvier).
+- Pas de nouvelle page (priorité à l'enrichissement). Outil : WebFetch direct indisponible la nuit → vérifs via l'agent web-fetch (URLs issues de WebSearch).
+- Publication : 494db02f + 9386df61 (FR), ac3501c8 + ea34f18e (EN) ; geo.py a aussi rafraîchi les descriptions JSON-LD Article EN de la nuit du 29/11 (galeries-lafayette, la-villette, port-hercule).
+- Stats 7 j hors robots et hors Cannes : 96 vues dont 29 Google, 1 clic partenaire (Viator Batignolles, 28/11) ; 24 h : 23 vues dont 3 Google, 0 clic. Pages les plus vues 7 j : accueils (9 EN + 7 FR), route-du-mimosa (8), font-romeu (4), EN isola-2000, mandelieu, noel-cote-d-azur (3).
+- À faire avec navigateur : rafraîchir gsc_cibles.md ; Search Console : réindexation lascaux, baux-de-provence, auvers-sur-oise, canal-saint-martin (+ EN) et pages en attente ; mettre à jour « Déjà ouvertes » de stations-de-ski-ouvertes (titre daté du 28/11) ; Pinterest .fr toujours bloqué (recours à décider par Anthony).
