@@ -517,3 +517,10 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Publication : 494db02f + 9386df61 (FR), ac3501c8 + ea34f18e (EN) ; geo.py a aussi rafraîchi les descriptions JSON-LD Article EN de la nuit du 29/11 (galeries-lafayette, la-villette, port-hercule).
 - Stats 7 j hors robots et hors Cannes : 96 vues dont 29 Google, 1 clic partenaire (Viator Batignolles, 28/11) ; 24 h : 23 vues dont 3 Google, 0 clic. Pages les plus vues 7 j : accueils (9 EN + 7 FR), route-du-mimosa (8), font-romeu (4), EN isola-2000, mandelieu, noel-cote-d-azur (3).
 - À faire avec navigateur : rafraîchir gsc_cibles.md ; Search Console : réindexation lascaux, baux-de-provence, auvers-sur-oise, canal-saint-martin (+ EN) et pages en attente ; mettre à jour « Déjà ouvertes » de stations-de-ski-ouvertes (titre daté du 28/11) ; Pinterest .fr toujours bloqué (recours à décider par Anthony).
+
+## 30/11/2026 (soir, passe « SEO »)
+- Stations de ski FR/EN : section « Déjà ouvertes au 30 novembre » (Val Thorens, Tignes, Val d'Isère, 2 Alpes, Montgenèvre, Chamonix, Cauterets, Les Angles, Avoriaz) + ouvertures 3-5/12 ; titres retouchés (ouvertes_1130.py).
+- Strasbourg : site officiel noel.strasbourg.eu = du 27/11 au 27/12 (11h30-18h les 24 et 25/12). Corrigé « 24 décembre » sur strasbourg, hub alsace, marches-de-noel-alsace/france, vacances-de-noel-2026 (FR+EN, agenda inclus). NB : le Reel 10 (vacances de Noël) disait peut-être 24/12 — ne pas le reposter.
+- Réveillon Paris : page conforme au programme officiel (mapping 23h50, feu à minuit ~10 min, fin 0h20). Programme Nice toujours non publié.
+- Routine de publication passée sur les deux sites, controle 0 erreur.
+- Pas de navigateur dispo : réindexations Search Console toujours en attente.
