@@ -202,7 +202,7 @@ Guide indépendant rédigé par l’équipe Clic&Site. Dates, prix et horaires s
 ## L’Aquitaine, des vignes de Bordeaux aux châteaux de la Dordogne
 
 - [L’Aquitaine, des vignes de Bordeaux aux châteaux de la Dordogne](https://clicandsite.fr/aquitaine/): Nos guides pour visiter l’Aquitaine : Bordeaux, Saint-Émilion, la dune du Pilat, Périgueux, Sarlat, La Roque-Gageac et le château de Beynac.
-- [Bergerac, la porte du Périgord pourpre](https://clicandsite.fr/aquitaine/bergerac/): Visiter Bergerac : la vieille ville à colombages, les statues de Cyrano, les balades en gabare sur la Dordogne, le château et les vins de Monbazillac.
+- [Bergerac, la porte du Périgord pourpre](https://clicandsite.fr/aquitaine/bergerac/): Visiter Bergerac : vieille ville à colombages, statues de Cyrano, gabares sur la Dordogne, Monbazillac, et l’office de tourisme du Quai Cyrano et ses horaires.
 - [Bordeaux, la belle endormie réveillée](https://clicandsite.fr/aquitaine/bordeaux/): Visiter Bordeaux : la place de la Bourse et le miroir d’eau, le Grand-Théâtre, la cathédrale Saint-André, les Chartrons et la Cité du Vin.
 - [La Roque-Gageac, entre falaise et rivière](https://clicandsite.fr/aquitaine/la-roque-gageac/): Visiter La Roque-Gageac, village entre falaise et Dordogne : le fort troglodytique, les balades en gabare, le canoë, le jardin exotique. Tarifs et conseils.
 - [La dune du Pilat, la plus haute d’Europe](https://clicandsite.fr/aquitaine/dune-du-pilat/): Visiter la dune du Pilat, la plus haute dune d’Europe : accès gratuit, tarifs du parking, escalier, coucher de soleil et bassin d’Arcachon.
@@ -264,7 +264,7 @@ Guide indépendant rédigé par l’équipe Clic&Site. Dates, prix et horaires s
 - [Ainhoa, village basque au pied de la montagne](https://clicandsite.fr/pays-basque/ainhoa/): Visiter Ainhoa, l’un des plus beaux villages de France, au Pays basque : sa grande rue de maisons labourdines, l’église, le fronton.
 - [Bayonne, la capitale du Pays basque](https://clicandsite.fr/pays-basque/bayonne/): Visiter Bayonne : les quais de la Nive et leurs maisons colorées, la cathédrale Sainte-Marie, le Musée basque, le Petit Bayonne, les halles.
 - [Biarritz, la reine des plages basques](https://clicandsite.fr/pays-basque/biarritz/): Visiter Biarritz en une journée : le Rocher de la Vierge, la Grande Plage et l’Hôtel du Palais, le phare, la Côte des Basques, les halles et le surf.
-- [Espelette, le village du piment](https://clicandsite.fr/pays-basque/espelette/): Que voir à Espelette : façades aux piments, château des Barons, église Saint-Étienne. Comptez 2 heures ; marché le mercredi matin, fête du piment fin octobre.
+- [Espelette, le village du piment](https://clicandsite.fr/pays-basque/espelette/): Que voir à Espelette, village du piment AOP du Pays basque : façades aux piments, château des Barons, église. Comptez 2 heures ; marché le mercredi matin.
 - [Hendaye, au bout de la côte basque](https://clicandsite.fr/pays-basque/hendaye/): Visiter Hendaye, à la frontière espagnole : la plage, les Deux Jumeaux, le château d’Abbadia (tarifs 2026) et la navette pour Hondarribia.
 - [La Rhune et son petit train à crémaillère](https://clicandsite.fr/pays-basque/la-rhune/): Monter à la Rhune (905 m) au Pays basque : le petit train à crémaillère de 1924 depuis le col de Saint-Ignace, saison 2026, tarifs.
 - [Saint-Jean-Pied-de-Port, la cité des pèlerins](https://clicandsite.fr/pays-basque/saint-jean-pied-de-port/): Visiter Saint-Jean-Pied-de-Port, au pied des Pyrénées : la rue de la Citadelle, la porte Saint-Jacques, la Nive.
@@ -285,7 +285,7 @@ Guide indépendant rédigé par l’équipe Clic&Site. Dates, prix et horaires s
 
 ## Les stations de ski des Pyrénées
 
-- [Les stations de ski des Pyrénées](https://clicandsite.fr/pyrenees/): Stations de ski des Pyrénées 2026-2027 (Font-Romeu, Saint-Lary, Cauterets, Peyragudes), Collioure et la Côte Vermeille : nos guides et conseils.
+- [Les stations de ski des Pyrénées](https://clicandsite.fr/pyrenees/): Stations de ski des Pyrénées : Cauterets dès le 27 novembre, Font-Romeu et Saint-Lary le 4 décembre, Tourmalet le 5, Peyragudes le 12. Forfaits et Collioure.
 - [Cauterets : la neige du Cirque du Lys](https://clicandsite.fr/pyrenees/cauterets/): Le Cirque du Lys à Cauterets ouvre le 27 novembre 2026, jusqu’au 18 avril 2027. Forfait 46 € la journée, Pont d’Espagne, accès depuis Lourdes.
 - [Collioure, le port des peintres](https://clicandsite.fr/pyrenees/collioure/): Visiter Collioure, sur la Côte Vermeille : le château royal (9 €), l’église et son clocher au bord de l’eau, le chemin du fauvisme, les anchois et les vins.
 - [Font-Romeu : le ski au soleil de la Cerdagne](https://clicandsite.fr/pyrenees/font-romeu/): Font-Romeu ouvre le 4 décembre 2026, jusqu’à fin mars ou début avril 2027. Forfait 49,50 € la journée, ski au soleil et accès en train jaune.
