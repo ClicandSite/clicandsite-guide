@@ -524,3 +524,16 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Réveillon Paris : page conforme au programme officiel (mapping 23h50, feu à minuit ~10 min, fin 0h20). Programme Nice toujours non publié.
 - Routine de publication passée sur les deux sites, controle 0 erreur.
 - Pas de navigateur dispo : réindexations Search Console toujours en attente.
+
+## 01/12/2026 (nuit) — routine automatique
+- Clones superficiels → fetch --unshallow avant sitemap. controle.py : 0 erreur FR et EN (14 avertissements chacun, connus).
+- Pages proches de la 1re page (script guide_gen/generateur/seo_1201n.py), « Mis à jour le 1er décembre 2026 » :
+  - espelette FR+EN (« piment pays basque » 18) : titre « piment AOP », FAQ piment AOP (AOC 2000, AOP 2002, 10 communes, cueillette fin août → 1er décembre au plus tard, poudre ou cordes de 20-100 piments — pimentdespelette.com + Wikipédia).
+  - bergerac FR+EN (EN « bergerac tourist information » 13) : titre « office de tourisme / Tourist Information », FAQ Quai Cyrano (1 rue des Récollets, 05 53 57 03 11 ; 10 h-13 h / 14 h-18 h mer.-sam. jusqu'au 18/12, lun.-sam. du 19/12 au 3/01 ; 16 h les 24 et 31/12 ; fermé 25/12 et 1/01 — fiches pays-bergerac-tourisme et dordogne-perigord-tourisme).
+  - hub pyrenees FR+EN (« station de ski sud ouest » 6 ; « ouverture stations pyrenees » 14,4) : titre « Stations de ski des Pyrénées : ouvertures 2026-2027 », description avec les dates du tableau en-bref (pas de FAQ sur ce hub).
+  - Non traité : « semaine ski tourmalet » (forfait 6 jours 2026-2027 = 294 € seulement chez guide-ski.fr ; n-py.com EN affiche encore la grille 2025-2026 ; la page FR officielle n'a pas pu être lue) ; date de fermeture Tourmalet discordante (29/03 guide-ski vs 4/04 skiinfo).
+- Saison : réveillon de Nice — aucun programme officiel de la Ville (recherche du 1/12, seulement des soirées privées) → inchangé.
+- Pas de nouvelle page (priorité à l'enrichissement).
+- Publication : adac6e94 + f2be3cae (FR), 63af9154 + f01b0ac7 (EN).
+- Stats 7 j hors robots et hors Cannes : 114 vues dont 30 Google, 1 clic partenaire ; 24 h : 34 vues dont 6 Google, 0 clic. Pages les plus vues 7 j : route-du-mimosa (8), font-romeu (8), accueils (6+6), mandelieu (4), noel-cote-d-azur (3).
+- À faire avec navigateur : rafraîchir gsc_cibles.md ; forfait 6 jours + date de fermeture Grand Tourmalet sur n-py.com ; Search Console : réindexation espelette, bergerac, pyrenees (+ EN) et pages en attente ; mettre à jour « Déjà ouvertes » de stations-de-ski-ouvertes (Courchevel, Méribel, Alpe d'Huez, Font-Romeu, Saint-Lary 3-5/12) ; Pinterest .fr toujours bloqué (recours à décider par Anthony).
