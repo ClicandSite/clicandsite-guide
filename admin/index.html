@@ -92,7 +92,7 @@ input,button{font-size:16px}
   <div id="tb" hidden>
     <h1>Tableau de bord Clic&amp;Site</h1>
     <div class="barre">
-      <span class="doux"><span class="point"></span>En direct · mis à jour à <b id="maj">—</b>, toutes les 30 s</span>
+      <span class="doux"><span class="point"></span>En direct · mis à jour à <b id="maj">—</b>, toutes les 30 s · <span id="robots">robots écartés</span></span>
       <button id="actu" type="button">Actualiser</button>
       <button id="sortir" type="button">Se déconnecter</button>
     </div>
@@ -173,7 +173,7 @@ input,button{font-size:16px}
     rows.forEach(function(r,i){var d=document.createElement('div');d.className='b';var a=document.createElement('span');a.textContent=r.nom;var g=document.createElement('i');g.style.width=Math.max(3,65*r.clics/max)+'%';g.style.background=col[i%4];var n=document.createElement('span');n.textContent=nf(r.clics);d.append(a,g,n);box.append(d)});
   }
   function draw(j){
-    var k=j.kpis;txt('maj',j.maintenant.slice(11,16));
+    var k=j.kpis;txt('maj',j.maintenant.slice(11,16));if(k.robots_jour!=null)txt('robots',nf(k.robots_jour)+' visites de robots écartées aujourd’hui ('+nf(k.robots_7j)+' sur 7 jours)');
     txt('k_vj',nf(k.vues_jour));txt('k_vh',nf(k.vues_heure));txt('k_cj',nf(k.clics_jour));
     txt('k_v7',nf(k.vues_7j));txt('k_c7',nf(k.clics_7j));txt('k_v30',nf(k.vues_30j));txt('k_c30',nf(k.clics_30j));
     txt('k_tx',k.vues_7j?(Math.round(1000*k.clics_7j/k.vues_7j)/10).toLocaleString('fr-FR')+' %':'—');
