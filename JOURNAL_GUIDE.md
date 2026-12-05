@@ -546,3 +546,9 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Nouvelle page idees/ou-skier-a-noel-2026 + ideas/where-to-ski-christmas-2026 (ski_noel.py, liens skinoel_links.py) : carte en tête des Idées, sitemap, liens depuis stations ouvertes, vacances de Noël, forfaits, hub pyrenees.
 - Stats 7 j (hors robots/Cannes) : 126 vues dont 42 Google, 3 clics partenaires (semaine précédente : 86 / 29 / 1). Top : font-romeu 13, route-du-mimosa 9, reveillon-cote-d-azur 9, galeries-lafayette 7.
 - À suivre : Saint-Lary / Tourmalet / Peyragudes (préouverture 5-9/12 prévue, à reconfirmer), Les Orres 12/12 ; Search Console (pas de navigateur) : réindexer stations-de-ski-ouvertes, font-romeu, saint-lary, grand-tourmalet, ou-skier-a-noel-2026.
+
+## 05/12/2026 (après-midi) — cap « visiteurs sur place »
+- Décision d'Anthony : viser surtout les mots-clés des gens DÉJÀ sur place (moment où ils réservent). Pas de QR dans le van EPS (pro), pas le studio (il le vend).
+- Données 30 j : 340 vues, 45 % France, 58 % ordinateur (préparation depuis chez soi).
+- Nouvelles pages FR+EN : idees/que-faire-a-cannes-quand-il-pleut, idees/que-faire-a-nice-quand-il-pleut (ideas/cannes-rainy-day, ideas/nice-rainy-day). Sources : cannes.com/OT Cannes (musée des Explorations du Monde 6,50 €, fermé lundi oct-mars, 10-13/14-17), cotedazurfrance (musée Bonnard 8 €, mar-dim 10-18, expo jusqu'au 23/05/2027). Liens depuis cannes, le-suquet, marche-forville, nice, musee-chagall, musee-matisse.
+- Pistes suivantes « sur place » : pages evergreen (ouvert le dimanche / le 25 décembre / le 1er janvier à Cannes-Nice, parkings, bateaux Lérins horaires), blocs « réserver aujourd'hui » en tête sur mobile, pages « ce week-end » seulement si la tâche de nuit est réactivée (en pause depuis le 01/12, réponse d'Anthony attendue).
