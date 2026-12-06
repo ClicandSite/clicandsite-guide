@@ -574,3 +574,19 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Stats (guide_events_reel, hors Cannes) : 24 h 24 vues dont 14 Google, 0 clic ; 7 j 119 vues dont 52 Google, 2 clics. Top 7 j : font-romeu 14, reveillon-cote-d-azur 9, galeries-lafayette 8, route-du-mimosa 5, noel-cote-d-azur 5, grand-tourmalet 5. Pages « sur place » : 1 vue en 7 j (trop récentes).
 - Pages créées depuis le relevé GSC du 05/12 : 3 (+ Monaco du 05/12 soir).
 - RESTE À FAIRE : lot 3 Strasbourg, Colmar (horaires marchés de Noël, pluie) ; mettre à jour « Ouvertes ce week-end » des stations (week-end du 12-13/12) vers jeudi 10/12 ; Saint-Lary nouvelle date ; Search Console (Anthony) : demander l'indexation des 3 nouvelles pages + colline-du-chateau.
+
+## 06/12/2026 (7 h 47) — passe automatique
+- Garde-fou : relevé GSC du 05/12 = 204 indexées / 82 non indexées (29 %) ; pages créées depuis ce relevé : 7 (dont 3 ce passage) → production normale.
+- controle.py : 0 erreur FR et EN avant et après.
+- 3 NOUVELLES PAGES (FR + EN), objectif « sur place » :
+  - idees/que-faire-a-strasbourg-quand-il-pleut + ideas/strasbourg-rainy-day (pluie_strasbourg.py) : strasbourg.eu musées (9 €/5 €, gratuit < 18 ans, caisses seulement, dernier billet 17 h 30 ; fermés lundi sauf palais Rohan fermé mardi ; 24 et 31/12 10-13/14-16 h, Musée historique fermé le 31 ; fermés 25/12 et 1/01 ; MUSÉE ALSACIEN FERMÉ POUR TRAVAUX jusqu'au 1/06/2028), Batorama circuit rouge 1 h 10.
+  - idees/marches-de-noel-colmar-horaires + ideas/colmar-christmas-market-hours (colmar_horaires.py) : marchés lun.-jeu. 11-19 h, ven.-dim. 10-20 h, 24/12 11-17 h ; marché gourmand plateau sportif de la Montagne-Verte 11-22 h jusqu'au 3/01 (jds.fr + evous.fr concordants) ; Unterlinden 14 €/9 €, gratuit < 12, fermé mardi, 24 et 31/12 9-16 h ; musée du Jouet 6,50 €/5 €, fermé mardi (jds, fiche déc. 2026). Non écrit (source unique) : horaires du 25/12, 26-27/12, 31/12, prix de la grande roue (10 €/8 € selon evous).
+  - idees/aeroport-de-nice-monaco-antibes-cannes + ideas/nice-airport-to-monaco-antibes-cannes (aeroport_nice.py) — programme 8 : nice.aeroport.fr (tram 2, quais ZOU! 80/81/82 au T2 sorties A1/A3, T1 sortie A0) + fiches ZOU! juin 2026 (80 : 21,40 €/21,80 € ; 82 : 11 €/11,40 €, ~47 min, 7 h 30-21 h 55). Tarif ligne 81 Cannes NON relevé (itineraires-zou inaccessible) → à compléter.
+  - Liens (lot3_links.py) : 5 FR/EN pour Strasbourg (+ hub alsace sans FAQ → pas de lien), 6 pour Colmar, 6 FR / 5 EN pour l'aéroport ; cartes Idées + sitemap.
+- CORRECTION alsace/colmar FR+EN : marché gourmand et grande roue sur le plateau sportif de la Montagne-Verte (et non place Rapp) — deux sources 2026.
+- Lot 3 du programme : Strasbourg (pluie) et Colmar (horaires marchés + pluie) FAIT. Programme 8 : Nice aéroport FAIT (Paris CDG/Orly, Marseille, Bordeaux restent).
+- Saison (passage rapide) : Saint-Lary / Tourmalet — rien de nouveau en ligne (résultats 2025) → inchangé.
+- OBJECTIF 1 : aucune requête restante de gsc_cibles.md traitable sans navigateur (liste à rafraîchir).
+- Publication : 2cab2785 + eea45642 (FR), 8a1ded95 + d049fd49 (EN) ; pages build success.
+- Stats (guide_events_reel, hors Cannes) : 24 h 30 vues dont 13 Google, 0 clic ; 7 j 129 vues dont 54 Google, 2 clics. Top 7 j : font-romeu 14, reveillon-cote-d-azur 9, galeries-lafayette 8, grand-tourmalet 6, opera-garnier 6. Pages « sur place » : 1 vue en 7 j.
+- RESTE À FAIRE : lot 4 Bordeaux, Biarritz, Bayonne ; tarif ligne 81 ; « Ouvertes ce week-end » des stations vers le 10/12 ; Search Console (Anthony) : indexation des 6 pages du jour + colline-du-chateau.
