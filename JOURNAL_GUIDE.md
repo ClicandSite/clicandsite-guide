@@ -590,3 +590,19 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Publication : 2cab2785 + eea45642 (FR), 8a1ded95 + d049fd49 (EN) ; pages build success.
 - Stats (guide_events_reel, hors Cannes) : 24 h 30 vues dont 13 Google, 0 clic ; 7 j 129 vues dont 54 Google, 2 clics. Top 7 j : font-romeu 14, reveillon-cote-d-azur 9, galeries-lafayette 8, grand-tourmalet 6, opera-garnier 6. Pages « sur place » : 1 vue en 7 j.
 - RESTE À FAIRE : lot 4 Bordeaux, Biarritz, Bayonne ; tarif ligne 81 ; « Ouvertes ce week-end » des stations vers le 10/12 ; Search Console (Anthony) : indexation des 6 pages du jour + colline-du-chateau.
+
+## 06/12/2026 (13 h 47) — passe automatique
+- Garde-fou : relevé GSC du 05/12 = 204 indexées / 82 non indexées (29 %) ; pages créées depuis ce relevé : 13 (dont 3 ce passage) → production normale.
+- Clones /home/claude en HEAD détaché (propres, à jour) → git checkout main + merge --ff-only.
+- controle.py : 0 erreur FR et EN avant et après.
+- 3 NOUVELLES PAGES (FR + EN), lot 4 du programme (pluie_sudouest.py, liens pluie_sudouest_links.py) :
+  - idees/que-faire-a-bordeaux-quand-il-pleut + ideas/bordeaux-rainy-day : bordeaux.fr fiches musée d'Aquitaine (mar.-dim. 11-18 h, fermé lundi et fériés, 7 €/4 €, 9 €/5 € avec expo), CAPC (idem, 7 rue Ferrère), MusBA (11-18 h sauf mardi, certains fériés), gratuité 1er dimanche ; Cité du Vin reprise de la page bordeaux (relevé nov.). Bassins des Lumières : adresse seulement (dates d'expo sans année → non écrites). Pas de carte « act » sur la page bordeaux : 3 cartes construites avec les liens GYG/Viator déjà présents sur aquitaine/bordeaux (l287, d468-ttd, 2 food tours).
+  - idees/que-faire-a-biarritz-quand-il-pleut + ideas/biarritz-rainy-day : tourisme64.com Aquarium (9 h 30-19 h hors saison, fermé 25/12, 17 €/12 €/15 €), Cité de l'Océan (14-19 h jusqu'aux vacances, puis 10-19 h, fermée 25/12, 15 €/11 €), Halles (7 h 30-14 h tous les jours, 24 et 31/12 jusqu'à 17 h, fermées 25/12 et 1/01).
+  - idees/que-faire-a-bayonne-quand-il-pleut + ideas/bayonne-rainy-day : tourisme64.com Musée basque (mar.-dim. 10-18 h, jeudi 13-20 h gratuit 18-20 h, fermé lundi et fériés sauf 15/08, 11 €/8 €, gratuit < 26 ans et 1er dimanche), Bonnat-Helleu (rouvert 27/11/2025, jusqu'au 31/12/2026 10-18 h sauf mardi, ven. 12-20 h, fermé 25/12 et 1/01, 14 €/10 €, gratuit ≤ 17 ans), Atelier du chocolat (lun.-sam. 9 h 30-11 h / 14-16 h, 8 €/6 €, 1 h 30).
+  - Liens entrants : 3 par page et par langue (bordeaux, saint-emilion, dune-du-pilat / biarritz, saint-jean-de-luz, hendaye / bayonne, espelette, ainhoa) + liens croisés Biarritz↔Bayonne dans le texte + cartes Idées + sitemap. Hubs aquitaine et pays-basque sans FAQ → pas de lien (à ajouter à la main un jour).
+  - Lot 4 : Bordeaux, Biarritz, Bayonne FAIT. Bonnat-Helleu : horaires 2027 non publiés → à revoir début janvier.
+- Saison (passage rapide) : Saint-Lary — toujours rien d'officiel pour 2026-2027 → inchangé.
+- OBJECTIF 1 : gsc_cibles.md épuisé (liste à rafraîchir avec la Search Console).
+- Publication : a34aec2e + 218feb14 (FR), eaf0d88e + 01675efd (EN) ; pages build success.
+- Stats (guide_events_reel, hors Cannes) : 24 h 55 vues dont 4 Google, 0 clic ; 7 j 155 vues dont 55 Google, 2 clics. Top 7 j : font-romeu 12, reveillon-cote-d-azur 9, galeries-lafayette 8, grand-tourmalet 7, opera-garnier 6, route-du-mimosa 5. Pages « sur place » : 1 vue en 7 j.
+- RESTE À FAIRE : lot 5 Avignon, Aix-en-Provence, Marseille ; tarif ZOU! ligne 81 ; « Ouvertes ce week-end » des stations vers le 10/12 ; Search Console (Anthony) : indexation des 3 pages de ce passage (+ 6 du matin, colline-du-chateau).
