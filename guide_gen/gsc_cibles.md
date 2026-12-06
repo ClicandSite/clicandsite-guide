@@ -109,3 +109,37 @@ best walking tour of canal saint-martin in english|2|9,5
 is a day trip to auvers-sur-oise from paris worth it|2|9,5
 bergerac tourist information|2|13,0
 Pages EN : positions 40-75 pour la plupart (site plus jeune) ; meilleures : tignes 12, chatel 15, la-grave 19, nice-carnival 13, palm-beach 15, ski-pass-prices 11.
+
+## RELEVÉ DU 06/12/2026 (Search Console clicandsite.fr, 28 jours : 68 clics, 19 k impressions, position moyenne 34,6)
+Indexation (rapport daté du 30/11) : 204 indexées / 82 non indexées (dont 76 « Détectée, actuellement non indexée »). 404 : 2 anciennes adresses de création de sites (normal). Noindex : mentions-legales.html (normal).
+Requêtes en position 3-30, par impressions (requête | impressions | position) — à traiter (titre/description/FAQ) si pas encore fait :
+- ouverture auron 2026 | 115 | 8,5
+- font romeu | 96 | 16,6  ← page font-romeu : viser la requête générique (titre « Font-Romeu : ski, … »)
+- musée grévin | 94 | 25,8 ; musée grévin prix | 39 | 10,3 ; musee grevin | 37 | 29,4 ; billets pour musée grévin | 26 | 22,8
+- fete du mimosa bormes 2027 | 88 | 10,2 (+ variantes bormes-les-mimosas 44/8,2, 34/8,2, fete mimosa bormes 2027 23/10,7, date corso fleuri 12/10,7)
+- ouverture font romeu 2026 | 88 | 7,3 (+ ouverture font romeu 44/9,2 ; date ouverture font romeu 20/7,5 ; ouverture station (de) ski font romeu 16/11,4, 14/11,4, 11/11,5)
+- route du mimosa 2027 | 83 | 7,7 (+ la route du mimosa 2027 15/8,3 ; route des mimosas 2027 14/8,6)
+- ouverture la mongie 2026 | 82 | 8 (+ station la mongie 46/8,8 ; la mongie ouverture 2026 29/9,5)
+- saint valentin 2027 | 77 | 9 (+ saint-valentin 2027 12/7,8)
+- ouverture superdevoluy 2026 | 77 | 9,4  ← pas de page Superdévoluy ? à vérifier / créer
+- festival de cannes 2027 | 75 | 7,5
+- ouverture grand tourmalet 2026 | 62 | 8,3
+- forfait la joue du loup 2027 | 47 | 9,4 (+ forfait ski la joue du loup 2027 11/10,1)
+- fermeture val thorens 2027 | 46 | 9 ; ouverture val thorens | 27 | 25,3 ; ouverture station ski val thorens | 12 | 26,7
+- ouverture station auron 2026 | 41 | 8,9
+- illumination champs-élysées 2026 | 38 | 10,6 (+ illuminations champs elysees 21/14,8 ; illumination champs élysées 2026 13/10,6)
+- la villette | 37 | 26,3
+- ouverture megeve 2026 | 28 | 9,4 ; ouverture piste megeve 2026 | 12 | 9,9
+- palm beach cannes | 27 | 17,4 ; palm beach | 14 | 27,1
+- ouverture peyragudes 2026 | 24 | 9,6
+- partir en france 2027 | 21 | 7,3
+- canal saint martin terrasse | 21 | 20
+- eurodisney entrée | 20 | 18,6
+- le mont gros nice | 17 | 8,8 ; visites colline du château | 15 | 13,8
+- ouverture stations pyrenees | 16 | 13,1 (+ pyrénées 12/14,4)
+- ouverture chatel 2026 | 14 | 9,9 ; ouverture montgenèvre 2026 | 11 | 7,5
+- les batignolles | 14 | 29,8 ; châtelet-les halles | 12 | 27,6
+- feu d'artifice 31 décembre 2026 | 13 | 6,8
+- les plages electroniques | 13 | 13,1
+- espelette : combien de temps pour visiter | 13 | 23,5 ; que voir à espelette | 12 | 15,5
+- visiter biarritz | 12 | 19,6 ; villa rothschild | 12 | 26,4
