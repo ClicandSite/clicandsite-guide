@@ -1,0 +1,6 @@
+# 07/12/2026 (7 h 47) : îles de Lérins FR+EN — FAQ « bateaux en hiver » (cotedazurfrance, fiches màj 30/06/2026 : Riviera Lines 18,50 € adulte, pas de traversée le dimanche du 1/11 au 1/04 ; Planaria toute l'année, 19,50 € adulte, 12 € enfant). gsc_cibles.md : toutes les requêtes du relevé du 6/12 déjà traitées.
+import sys; sys.path.insert(0,'/tmp/g'); import retitle
+print(retitle.add_faq('/home/claude/clicandsite-guide','cote-d-azur/iles-de-lerins','Y a-t-il des bateaux pour les îles de Lérins en hiver ?',
+ 'Oui. Pour Sainte-Marguerite, Riviera Lines part du bout du quai Saint-Pierre (18,50 € l’adulte en 2026), mais il n’y a pas de traversée le dimanche du 1er novembre au 1er avril. Pour Saint-Honorat, Planaria, la compagnie de l’abbaye, assure des navettes toute l’année (19,50 € l’adulte, 12 € l’enfant).','fr'))
+print(retitle.add_faq('/home/claude/clicandsite-guide-en','french-riviera/lerins-islands','Are there boats to the Lérins Islands in winter?',
+ 'Yes. For Sainte-Marguerite, Riviera Lines leaves from the end of Quai Saint-Pierre (€18.50 per adult in 2026), but there are no crossings on Sundays from 1 November to 1 April. For Saint-Honorat, Planaria, the abbey’s company, runs shuttles all year round (€19.50 per adult, €12 per child).','en'))
