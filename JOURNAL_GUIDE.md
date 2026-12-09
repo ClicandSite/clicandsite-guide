@@ -794,3 +794,18 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Stats (guide_events_reel, hors Cannes) : 24 h 42 vues dont 4 Google, 0 clic ; 7 j 200 vues dont 60 Google, 2 clics. Top 7 j : reveillon-cote-d-azur 14, route-du-mimosa 8, galeries-lafayette 7, font-romeu 7, opera-garnier 6, accueil 6.
 - RESTE À FAIRE : Marseille → Aix (train 37/j, 44 min, horaire 10/12 ; prix et car 50 à vérifier) ; Saint-Lary / Tourmalet ; « Ouvertes ce week-end » à rafraîchir le 10-11/12 ; Colmar pluie ; lot 7 Corse ; aéroports Biarritz / Ajaccio / Bastia / Toulon ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : + FR marseille-cassis-train, cannes-grasse-train ; EN marseille-to-cassis-train, cannes-to-grasse-train.
 - Place (09/12 14 h) : sites publiés FR 453 Mo / EN 429 Mo (limite Pages 1 Go) ; dépôts 616 Mo / 450 Mo ; base Supabase 112 Mo (limite 500 Mo, tables stats 384 Ko). Suivi ajouté à chaque passage (étape 6 bis, demande d'Anthony).
+
+## 09/12/2026 (19 h 47) — passe automatique
+- Garde-fou : relevé GSC du 06/12 = 204 indexées / 82 non indexées (29 %), relevé de moins de 7 jours ; pages créées depuis : 36 (34 + 2 ce passage) → production normale.
+- Clones /home/claude en HEAD détaché (propres) → git checkout -B main origin/main. controle.py : 0 erreur FR et EN avant et après.
+- 2 NOUVELLES PAGES (FR + EN), programme 8 « comment aller de A à B » (trains_1209s.py, liens trains_1209s_links.py) — sources relevées le 9/12 :
+  - idees/marseille-aix-en-provence-train + ideas/marseille-to-aix-en-provence-train : SNCF Connect (horaire du 10/12 : 37 TER/j, 44 min moy., 39 mini, 5 h 36-21 h 53, Saint-Charles → Aix centre ; retour 40/j, dernier 22 h 23) ; prix non publié (Omio confond avec Aix TGV) → non écrit ; fiche OT Aix « gare centre-ville » (màj 8/12/2026 : 5 min à pied du cours Mirabeau et de la gare routière) ; bus 40 gare TGV (article SNCF Connect) ; car 50 (marseille-tourisme + page guide 12/11 : 10-15 min, ~40 min) ; musées et marché de Noël repris de la page pluie Aix (6/12).
+  - idees/nice-antibes-train + ideas/nice-to-antibes-train : SNCF Connect (horaire du 10/12 : 86 trajets/j, 26 min moy., 16 mini, 5 h 33-22 h 42 ; retour horaire du 2/11 : dernier 23 h 02 → écrit « vers 23 h, à vérifier ») ; prix 2 € vs 7 € incohérent → non écrit ; fiche OT Antibes « gare SNCF » (màj 6/07/2026 : ~10 min à pied du centre historique) ; marché, Picasso, Fort Carré repris de la page dimanche Antibes.
+  - Liens entrants : Aix 5 par langue (aix-en-provence, marseille, pluie Aix, pluie Marseille, Marseille-Cassis) ; Antibes 6 (antibes, musée Picasso, Fort Carré, Antibes dimanche, Nice-Cannes, aéroport de Nice) ; cartes Idées + sitemap.
+- Saison (passage rapide) : Saint-Lary — seul résultat « 11 décembre » = article 2024 → « Reporté » maintenu.
+- OBJECTIF 1 : gsc_cibles.md épuisé → nouveau relevé GSC nécessaire (Anthony).
+- Publication : 9fc292f0 + 590bf104 (FR), 9ffa2310 + 99bb75a5 (EN).
+- Stats (guide_events_reel, hors Cannes) : 24 h 43 vues dont 0 Google, 0 clic ; 7 j 205 vues dont 59 Google, 2 clics. Top 7 j : reveillon-cote-d-azur 13, route-du-mimosa 8, font-romeu 7, opera-garnier 6, galeries-lafayette 6, accueil 6. Pages « sur place » : 2 vues en 7 j.
+- Place : sites publiés FR 454 Mo / EN 429 Mo ; dépôts 617 Mo / 451 Mo ; base Supabase 112 Mo.
+- Bilan du 09/12 : 9 nouvelles pages FR + 9 EN sur les 4 passages.
+- RESTE À FAIRE : « Ouvertes ce week-end » à rafraîchir le 10-11/12 ; Saint-Lary / Tourmalet ; Colmar pluie ; lot 7 Corse ; aéroports Biarritz / Ajaccio / Bastia / Toulon ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : + FR marseille-aix-en-provence-train, nice-antibes-train ; EN marseille-to-aix-en-provence-train, nice-to-antibes-train.
