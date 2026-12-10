@@ -89,7 +89,7 @@
   <url><loc>https://clicandsite.fr/normandie/mont-saint-michel/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://clicandsite.fr/normandie/etretat/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/normandie/honfleur/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://clicandsite.fr/normandie/plages-du-debarquement/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://clicandsite.fr/normandie/plages-du-debarquement/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/normandie/rouen/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.fr/chateaux-de-la-loire/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://clicandsite.fr/chateaux-de-la-loire/chambord/</loc><lastmod>2026-11-17</lastmod></url>
@@ -138,8 +138,8 @@
   <url><loc>https://clicandsite.fr/paris/pierrefonds/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://clicandsite.fr/pays-basque/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/saint-malo/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/dinan/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/saint-malo/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/dinan/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/carnac/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/ploumanach/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/quimper/</loc><lastmod>2026-11-18</lastmod></url>
@@ -229,7 +229,7 @@
   <url><loc>https://clicandsite.fr/chateaux-de-la-loire/blois/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://clicandsite.fr/chateaux-de-la-loire/cheverny/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://clicandsite.fr/chateaux-de-la-loire/chaumont-sur-loire/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://clicandsite.fr/normandie/bayeux/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://clicandsite.fr/normandie/bayeux/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/normandie/deauville/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/pays-basque/la-rhune/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/pays-basque/saint-jean-pied-de-port/</loc><lastmod>2026-11-17</lastmod></url>
@@ -254,12 +254,12 @@
   <url><loc>https://clicandsite.fr/alsace/haut-koenigsbourg/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://clicandsite.fr/alsace/obernai/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://clicandsite.fr/alsace/mulhouse/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://clicandsite.fr/normandie/caen/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://clicandsite.fr/normandie/caen/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/normandie/trouville/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/rennes/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/rennes/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/belle-ile/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/golfe-du-morbihan/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/cancale/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/cancale/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/pays-basque/hendaye/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://clicandsite.fr/pays-basque/sare/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/corse/corte/</loc><lastmod>2026-11-18</lastmod></url>
@@ -306,13 +306,13 @@
   <url><loc>https://clicandsite.fr/idees/paris-versailles-train/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/paris-disneyland-rer-a/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/paris-fontainebleau-train/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://clicandsite.fr/idees/paris-mont-saint-michel-train/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://clicandsite.fr/idees/paris-mont-saint-michel-train/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/bordeaux-saint-emilion-train/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/paris-chantilly-train/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/gare-avignon-tgv-centre-ville/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/strasbourg-colmar-train/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/nice-menton-train/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://clicandsite.fr/idees/paris-rouen-train/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://clicandsite.fr/idees/paris-rouen-train/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/marseille-cassis-train/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/cannes-grasse-train/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/marseille-aix-en-provence-train/</loc><lastmod>2026-12-10</lastmod></url>
