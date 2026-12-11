@@ -925,7 +925,7 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
   - Liens entrants : 6 par langue et par page (mulhouse, strasbourg, colmar, riquewihr, eguisheim, marchés de Noël Alsace, horaires Colmar, Strasbourg-Colmar, Strasbourg-Obernai, aéroport Bâle-Mulhouse, Strasbourg pluie, Strasbourg-Colmar 25/12) ; cartes Idées + sitemap.
 - ENRICHI alsace/mulhouse FR + EN : FAQ marché de Noël 2026 (la page n'en parlait pas).
 - OBJECTIF 1 : gsc_cibles.md épuisé → nouveau relevé GSC nécessaire (Anthony).
-- Publication : 54986b0e + 864fe43a (FR), 619d8974 + fa180a0a (EN) ; pages build EN success, FR en cours au moment du journal.
+- Publication : 54986b0e + 864fe43a (FR), 619d8974 + fa180a0a (EN) ; pages build and deployment success (FR et EN).
 - Stats (guide_events_reel, hors Cannes) : 24 h 4 vues dont 1 Google, 0 clic ; 7 j 192 vues dont 48 Google, 0 clic. Top 7 j : reveillon-cote-d-azur 11, accueil 6, font-romeu 6, opera-garnier 6, route-du-mimosa 5, megeve 5. Pages « sur place » : 8 vues en 7 j.
 - Place (11/12 14 h 15) : sites publiés FR 454 Mo / EN 430 Mo ; dépôts 618 Mo / 452 Mo ; base Supabase 112 Mo.
 - RESTE À FAIRE : revérifier Saint-Lary (13/12), Cauterets, Peyragudes le 12 ; « Ouvertes ce week-end » → 19-20/12 à partir du 14/12 ; Colmar → villages (navettes) ; page Èze (bus) ; Saint-Paul-de-Vence (bus 400) ; Arcachon ; lot 7 Corse ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : + FR strasbourg-mulhouse-train, paris-strasbourg-train, paris-colmar-train (+ réindexer alsace/mulhouse) ; EN strasbourg-to-mulhouse-train, paris-to-strasbourg-train, paris-to-colmar-train.
