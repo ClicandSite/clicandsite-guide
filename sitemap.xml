@@ -138,12 +138,12 @@
   <url><loc>https://clicandsite.fr/paris/pierrefonds/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://clicandsite.fr/pays-basque/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/saint-malo/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/dinan/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/saint-malo/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/dinan/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/carnac/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/ploumanach/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/quimper/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/concarneau/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/quimper/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/concarneau/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/pays-basque/biarritz/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://clicandsite.fr/pays-basque/saint-jean-de-luz/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://clicandsite.fr/pays-basque/bayonne/</loc><lastmod>2026-12-06</lastmod></url>
@@ -241,7 +241,7 @@
   <url><loc>https://clicandsite.fr/provence/mont-ventoux/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/gr34-sentier-des-douaniers/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/quiberon/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/pointe-du-raz/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/pointe-du-raz/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/pyrenees/collioure/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/pyrenees/cote-vermeille/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/prix-forfaits-ski-2026-2027/</loc><lastmod>2026-12-12</lastmod></url>
@@ -256,7 +256,7 @@
   <url><loc>https://clicandsite.fr/alsace/mulhouse/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://clicandsite.fr/normandie/caen/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/normandie/trouville/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://clicandsite.fr/bretagne/rennes/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clicandsite.fr/bretagne/rennes/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/belle-ile/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/golfe-du-morbihan/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://clicandsite.fr/bretagne/cancale/</loc><lastmod>2026-12-10</lastmod></url>
@@ -306,7 +306,7 @@
   <url><loc>https://clicandsite.fr/idees/paris-versailles-train/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/paris-disneyland-rer-a/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/paris-fontainebleau-train/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://clicandsite.fr/idees/paris-mont-saint-michel-train/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clicandsite.fr/idees/paris-mont-saint-michel-train/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/bordeaux-saint-emilion-train/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/paris-chantilly-train/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/gare-avignon-tgv-centre-ville/</loc><lastmod>2026-12-11</lastmod></url>
@@ -320,8 +320,8 @@
   <url><loc>https://clicandsite.fr/idees/strasbourg-colmar-25-decembre/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/que-faire-a-monaco-le-dimanche/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/que-faire-a-marseille-le-dimanche/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://clicandsite.fr/idees/rennes-saint-malo-train/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://clicandsite.fr/idees/paris-saint-malo-train/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clicandsite.fr/idees/rennes-saint-malo-train/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://clicandsite.fr/idees/paris-saint-malo-train/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/paris-bayeux-train/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/nice-villefranche-cap-ferrat/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.fr/idees/avignon-arles-train/</loc><lastmod>2026-12-11</lastmod></url>
