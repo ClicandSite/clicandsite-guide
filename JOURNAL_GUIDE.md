@@ -998,3 +998,19 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Place (12/12 14 h 30) : sites publiés FR 454 Mo / EN 430 Mo ; dépôts 619 Mo / 452 Mo ; base Supabase 112 Mo.
 - RESTE À FAIRE : Saint-Lary (ouverture réelle le 13), Cauterets, Peyragudes/Tourmalet (19) ; « Ouvertes ce week-end » → 19-20/12 à partir du 14/12 ; après le 13/12, revoir les chiffres des pages train les plus vues ; tarif bus Baïa ; Altibus Moûtiers ; Corse ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : + FR bordeaux-arcachon-train, marseille-avignon-train (+ réindexer provence/avignon, aquitaine/dune-du-pilat) ; EN bordeaux-to-arcachon-train, marseille-to-avignon-train.
 - 12/12 19h50 Pinterest : profil relu (36 épingles, pas de doublon) ; import Insta « Kaysersberg, Noël d'artisans » rangé de Réseaux vers Noël et Nouvel An. Nouvelle épingle 37 « Nice airport to Monaco, Antibes and Cannes by tram and bus » (tram 2, bus 80 à 21,40 €, 81, 82 ; vérifié nice.aeroport.fr + fiche ZOU ligne 80) → clicandsite.com/ideas/nice-airport-to-monaco-antibes-cannes/, tableau Côte d'Azur ; image sur la page EN (pins/make_pins13.py ; titre « to the Riviera », pas « without a taxi », par égard pour EPS).
+
+## 12/12/2026 (19 h 47) — passe automatique
+- Garde-fou : relevé GSC du 06/12 = 204 indexées / 82 non indexées (29 %), relevé de 6 jours ; pages créées depuis : 58 (57 + 1 ce passage) → 1 seule page pour rester sous 60. Dès le 13/12 le relevé aura 7 jours → sans NOUVEAU RELEVÉ GSC, 1-2 pages/passage et enrichissement des pages faibles.
+- Clones en HEAD détaché (propres) → git checkout -B main origin/main. controle.py : 0 erreur FR et EN avant et après.
+- Saison (rapide) : Cauterets / Saint-Lary — rien de neuf trouvé en ligne (n-py non relu) ; pas de modification.
+- 1 NOUVELLE PAGE (FR + EN), programme 8 (eze_1212s.py, liens eze_1212s_links.py) — sources relevées le 12/12 :
+  - idees/nice-eze-bus-train + ideas/nice-to-eze-bus-train : transitapp bus 82 (horaire du dim. 13/12 : Vauban → « Eze village » ~25 min, toutes les 45-75 min, puis col d'Èze) ; transitapp bus 83 (relevé 11/10 : gare d'Èze → village ~21 min, ~toutes les 75 min) ; SNCF Connect Nice → Èze (13/12 : 63 trains/j, 9-11 min ; prix non affiché → non écrit ; dernier train non écrit, « vérifiez ») ; explorenicecotedazur (màj 2/12) ticket Lignes d'Azur 1,70 € ; fiche ZOU 602 (arrêts ; horaires d'hiver non lus → « vérifiez ») ; jardin d'Èze, parkings, sentier Nietzsche repris des pages du guide (nov. 2026). Carte acts GYG l12561 + Viator d478-88256P3 (page Èze).
+  - Liens entrants : 5 par langue (eze, sentier-nietzsche, nice, Nice-Monaco, Nice-Villefranche) ; carte Idées + sitemap.
+- ENRICHI cote-d-azur/eze FR + EN : FAQ « Comment aller de Nice à Èze sans voiture ? ».
+- Étudié, NON fait : Nice → Saint-Paul-de-Vence (ligne 400 : horaires et exploitant non vérifiables ce soir).
+- OBJECTIF 1 : gsc_cibles.md épuisé → nouveau relevé GSC nécessaire (Anthony).
+- Publication : 344f543c + 0be2da98 (FR), f248cc9b + 42e8ab49 (EN) ; pages build and deployment success (FR et EN).
+- Stats (guide_events_reel, hors Cannes) : 24 h 18 vues dont 0 Google, 2 clics ; 7 j 180 vues dont 28 Google, 2 clics. Top 7 j : reveillon-cote-d-azur 11, accueil 7, cote-d-azur-25-decembre-1er-janvier 6, font-romeu 5, route-du-mimosa 4, esterel-massif (EN) 3. Pages « sur place » : 20 vues en 7 j (10 en 24 h).
+- Place (12/12 20 h 30) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 616 Mo / 452 Mo ; base Supabase 112 Mo.
+- Pages créées le 12/12 : 7 (2 + 2 + 2 + 1).
+- RESTE À FAIRE : Saint-Lary (ouverture réelle le 13), Cauterets, Peyragudes/Tourmalet (19) ; « Ouvertes ce week-end » → 19-20/12 à partir du 14/12 ; après le 13/12, revoir les chiffres des pages train les plus vues ; Nice → Saint-Paul-de-Vence ; tarif bus Baïa ; Altibus Moûtiers ; Corse ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : + FR idees/nice-eze-bus-train ; EN ideas/nice-to-eze-bus-train.
