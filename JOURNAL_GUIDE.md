@@ -1061,3 +1061,17 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Place (13/12 14 h 05) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 617 Mo / 453 Mo ; base Supabase 112 Mo.
 - Pages créées ce passage : 0 (total 13/12 : 2).
 - RESTE À FAIRE : Saint-Lary, Cauterets, Peyragudes/Tourmalet (19) ; « Ouvertes ce week-end » → 19-20/12 à partir du 14/12 ; programme Monaco du 31/12 ; revoir les chiffres des pages train les plus vues (service du 13/12) ; marché de Vintimille 25/12 et 1/01 ; ZOU 655 dimanche ; tarif bus Baïa ; Altibus Moûtiers ; horaires ligne 11 Ajaccio ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : réindexer FR idees/reveillon-cote-d-azur, corse/ajaccio, corse/bastia ; EN ideas/new-years-eve-french-riviera, corsica/ajaccio, corsica/bastia.
+
+## 13/12/2026 (19 h 47) — passe automatique
+- Garde-fou : dernier relevé GSC du 06/12 (204 indexées / 82 non indexées, 29 %) a 7 jours ; pages créées depuis : 61 (60 + 1 ce passage) → réduction (1-2 pages max). NOUVEAU RELEVÉ GSC NÉCESSAIRE (Anthony).
+- Clones en HEAD détaché → git checkout -B main origin/main. controle.py : 0 erreur FR et EN avant et après (erreur search.json transitoire corrigée par search_index.py).
+- Saison (rapide) : Saint-Lary (ouverture partielle annoncée le 13), Cauterets, Peyragudes/Tourmalet — rien de plus récent trouvé (guide-ski.fr du 9/12 seulement) ; rien modifié.
+- 1 NOUVELLE PAGE (FR + EN), programme 3 (pluie_colmar_1213s.py, liens pluie_colmar_1213s_links.py) — sources relevées le 13/12 :
+  - idees/que-faire-a-colmar-quand-il-pleut + ideas/colmar-rainy-day : musee-unterlinden.com (màj 17/11/2026 : mer.-lun. 9-18 h, fermé mardi, 24 et 31/12 9-16 h, fermé 25/12 et 1/01 ; 14 €/9 €, gratuit < 12 ans) ; citypass.tourisme-colmar.com : musée du Jouet (déc. et petites vacances 10-18 h tous les jours, sinon 10-17 h fermé mardi ; 6,50 €/5 €), musée Bartholdi (mar.-dim. 10-12 h/14-18 h, 16 h les 24 et 31/12, pause annuelle 1/01-5/02 ; 5 €, gratuit < 18 ans), musée d'Histoire naturelle (fermé lundi ; 6 €/4,50 €), église des Dominicains (ouverte jusqu'au 30/12 puis 5/03 ; 2 €), City Pass 35 €/30 € 7 jours. Koïfhus et marchés jusqu'au 29/12 : page du guide. Carte acts GYG l2924 (barque, page Colmar).
+  - Liens entrants : 6 par langue (colmar, marchés de Noël de Colmar, Strasbourg pluie, Strasbourg-Colmar train, 25 décembre Alsace, Paris-Colmar train) ; carte Idées + sitemap.
+- OBJECTIF 1 : gsc_cibles.md épuisé → nouveau relevé GSC nécessaire (Anthony).
+- Publication : b0c5bbdf + 0dcd084a (FR), aad34dc6 + 2e610410 (EN).
+- Stats (guide_events_reel, hors Cannes) : 24 h 11 vues dont 1 Google, 0 clic ; 7 j 132 vues dont 24 Google, 2 clics. Top 7 j : reveillon-cote-d-azur 11, accueil 7, cote-d-azur-25-decembre-1er-janvier 6, EN french-riviera-christmas-day 3, ou-partir-en-france-en-2027 3, noel-a-paris 3, route-du-mimosa 3. Pages « sur place » : 24 vues en 7 j.
+- Place (13/12 20 h 10) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 617 Mo / 453 Mo ; base Supabase 112 Mo.
+- Pages créées le 13/12 : 3 (1 + 1 + 0 + 1).
+- RESTE À FAIRE : « Ouvertes ce week-end » → 19-20/12 dès le 14/12 ; Saint-Lary, Cauterets, Peyragudes/Tourmalet (19) ; programme Monaco du 31/12 ; chiffres des pages train (service du 13/12) ; marché de Vintimille 25/12 et 1/01 ; ZOU 655 dimanche ; tarif bus Baïa ; Altibus Moûtiers ; horaires ligne 11 Ajaccio ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : + FR idees/que-faire-a-colmar-quand-il-pleut ; EN ideas/colmar-rainy-day.
