@@ -1106,3 +1106,17 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Place (14/12 8 h 10) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 617 Mo / 453 Mo ; base Supabase 112 Mo.
 - Pages créées ce passage : 0.
 - RESTE À FAIRE : bascule des prix IDFM après le 1/01/2027 ; bilan stations après le 19/12 ; programme Monaco du 31/12 ; chiffres des pages train (service du 13/12) ; marché de Vintimille 25/12 et 1/01 ; ZOU 655 dimanche ; ligne 8 Biarritz ; Altibus Moûtiers ; ligne 11 Ajaccio ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : réindexer FR idees/aeroport-cdg-roissy-paris, idees/aeroport-d-orly-paris, idees/paris-disneyland-rer-a ; EN ideas/cdg-airport-to-paris, ideas/orly-airport-to-paris, ideas/paris-to-disneyland-rer-a.
+
+## 14/12/2026 (13 h 47) — passe automatique
+- Garde-fou : dernier relevé GSC du 06/12 (204 indexées / 82 non indexées, 29 %) a 8 jours ; pages créées depuis : 61 → réduction (1-2 pages max). CE PASSAGE : 0 nouvelle page (voir « Étudié ») → corrections. NOUVEAU RELEVÉ GSC NÉCESSAIRE (Anthony).
+- controle.py : 0 erreur FR et EN avant et après.
+- Saison (rapide) : programme officiel du 31/12/2026 à Monaco enfin publié (mairie.mc, « Visite et ouverture du Village de Noël 2026 – La Forêt enchantée ») : soirée avec DJ sur deux scènes 21 h-2 h, feu d'artifice dès minuit, port Hercule ; village 4/12/2026-3/01/2027, dim.-jeu. 11 h-22 h 30, ven.-sam. 11 h-23 h.
+  - CORRIGÉ idees/reveillon-cote-d-azur + ideas/new-years-eve-french-riviera (page la plus vue) : « En 2025… le programme 2026 sera publié » → programme 2026 ; FAQ Monaco mise à jour ; source ajoutée (monaco_nye_1214a.py).
+  - ENRICHI cote-d-azur/monaco + french-riviera/monaco : FAQ « Que faire à Monaco pendant les fêtes ? » (village + 31/12) (monaco_faq_1214a.py).
+- Étudié, NON créé : « Saint-Malo quand il pleut » (horaires d'hiver du Grand Aquarium non publiés pour oct.-déc. sur tourismebretagne.com ; Demeure de corsaire : horaires non rattachés aux périodes ; musée d'Histoire : seule source datée inconnue) ; « Marseille le 25 décembre / 1er janvier » (horaires des jours fériés de la foire aux santons seulement déduits du planning hebdo par jds.fr ; le dimanche-page couvre déjà Mucem fermé le 25).
+- OBJECTIF 1 : gsc_cibles.md épuisé → nouveau relevé GSC nécessaire (Anthony).
+- Publication : febe21ec + 5c5a6d0f (FR), e6d98850 + aa2e5ae8 (EN).
+- Stats (guide_events_reel, hors Cannes) : 24 h 23 vues dont 0 Google, 2 clics ; 7 j 131 vues dont 16 Google, 4 clics. Top 7 j : accueil 8, reveillon-cote-d-azur 8, noel-a-paris 6, cote-d-azur-25-decembre-1er-janvier 6, ou-skier-a-noel-2026 3. Pages « sur place » : 28 vues en 7 j.
+- Place (14/12 14 h 30) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 617 Mo / 453 Mo ; base Supabase 112 Mo.
+- Pages créées ce passage : 0.
+- RESTE À FAIRE : bascule des prix IDFM après le 1/01/2027 ; bilan stations après le 19/12 ; chiffres des pages train (service du 13/12) ; marché de Vintimille 25/12 et 1/01 ; ZOU 655 dimanche ; ligne 8 Biarritz ; Altibus Moûtiers ; ligne 11 Ajaccio ; Saint-Malo pluie (attendre horaires d'hiver aquarium) ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : réindexer FR idees/reveillon-cote-d-azur, cote-d-azur/monaco ; EN ideas/new-years-eve-french-riviera, french-riviera/monaco.
