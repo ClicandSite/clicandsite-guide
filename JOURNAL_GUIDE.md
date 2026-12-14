@@ -1088,7 +1088,7 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Étudié, NON créé : page « aéroport de Biarritz → centre » (fiche ligne 8 non lisible, Biarritz centre non confirmé).
 - Programme 9 : _outils/cta.py relancé ; il ajoutait l'encadré « À réserver » sur 13 pages (stations des 3 Vallées/Tarentaise, Avoriaz, La Clusaz, Milandes, Marqueyssac, Quimper, Padirac, Batignolles) mais controle.py les signale alors en liens partenaires en double → annulé (ces pages n'ont qu'un lien GYG). Pour elles, il faudrait un 2e lien partenaire déjà présent sur une page du même lieu. ~90 autres pages sans encadré n'ont pas de carte « act » GYG (widget seulement).
 - OBJECTIF 1 : gsc_cibles.md épuisé → nouveau relevé GSC nécessaire (Anthony).
-- Publication : eb7b2349 + 173f0aad (FR), 553e9b72 + 46f8427c (EN) ; pages build and deployment success EN, FR en cours au moment de l'écriture.
+- Publication : eb7b2349 + 173f0aad (FR), 553e9b72 + 46f8427c (EN) ; pages build and deployment success (FR et EN).
 - Stats (guide_events_reel, hors Cannes) : 24 h 13 vues dont 1 Google, 2 clics ; 7 j 125 vues dont 22 Google, 4 clics. Top 7 j : reveillon-cote-d-azur 11, accueil 7, cote-d-azur-25-decembre-1er-janvier 6, EN french-riviera-christmas-day 3, ou-skier-a-noel-2026 3, noel-a-paris 3, route-du-mimosa 3. Pages « sur place » : 24 vues en 7 j.
 - Place (14/12 2 h 20) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 617 Mo / 453 Mo ; base Supabase 112 Mo.
 - Pages créées ce passage : 0.
