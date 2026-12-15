@@ -1135,3 +1135,18 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Place (14/12 20 h) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 618 Mo / 453 Mo ; base Supabase 112 Mo.
 - Pages créées le 14/12 : 1 (0 + 0 + 0 + 1).
 - RESTE À FAIRE : bascule des prix IDFM après le 1/01/2027 ; bilan stations après le 19/12 ; chiffres des pages train (service du 13/12) ; Cité du Vin le 1/01 ; marché de Vintimille 25/12 et 1/01 ; ZOU 655 dimanche ; ligne 8 Biarritz ; Altibus Moûtiers ; ligne 11 Ajaccio ; Saint-Malo pluie ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : + FR idees/bordeaux-25-decembre-1er-janvier ; EN ideas/bordeaux-christmas-day-new-years-day.
+
+## 15/12/2026 (1 h 47) — passe automatique
+- Garde-fou : dernier relevé GSC du 06/12 (204 indexées / 82 non indexées, 29 %) a 9 jours ; pages créées depuis : 63 (62 + 1 ce passage) → réduction (1-2 pages max). NOUVEAU RELEVÉ GSC NÉCESSAIRE (Anthony).
+- Clones en HEAD détaché → git checkout --detach origin/main (arbre propre). controle.py : 0 erreur FR et EN avant et après.
+- Saison (vérif. complète) : rien de neuf trouvé pour Peyragudes / Tourmalet / Saint-Lary / Cauterets (skiinfo, guide-ski sans mise à jour) ; section « Ouvertes ce week-end des 19 et 20 décembre » déjà à jour (14/12) ; marchés de Noël, carnaval, citron, mimosa : rien à corriger.
+- CORRIGÉ Gros-Horloge de Rouen : 7,70 €/3,90 € → 7,85 €/4 € (Rouen Tourisme visiterouen.com, rouen.fr, onivapp màj 30/11/2026) sur normandie/rouen, idees/paris-rouen-train + EN normandy/rouen, ideas/paris-to-rouen-train.
+- 1 NOUVELLE PAGE (FR + EN) (pluie_rouen_1215n.py, liens pluie_rouen_1215n_links.py) — sources relevées le 15/12 :
+  - idees/que-faire-a-rouen-quand-il-pleut + ideas/rouen-rainy-day : historial-jeannedarc.fr (mar.-dim. 10-19 h, dernière visite 17 h 15, fermé lundi, 25/12, 1/01 ; 11 €/8 €/famille 32 €) ; visiterouen.com (Gros-Horloge oct.-mars mar.-dim. 14-18 h ; cathédrale nov.-déc. lun. 14-18 h, mar.-sam. 9-12/14-18 h, dim. 8-12/14-18 h, gratuite ; Munaé 185 rue Eau-de-Robec, gratuit, fermé mardi) ; Beaux-Arts gratuit 10-18 h fermé mardi, 25/12, 1/01 (onivapp 30/11/2026 + normandielovers) ; Munaé fermé 24, 25, 31/12 et 1/01 (onivapp citant la Ville). Panorama XXL fermé, Céramique fermé → non cités. Carte acts = page Rouen (0).
+  - Liens entrants : 5 par langue (rouen, Paris-Rouen train, Honfleur, Étretat, marchés de Noël France) ; carte Idées + sitemap.
+- OBJECTIF 1 : gsc_cibles.md épuisé → nouveau relevé GSC nécessaire (Anthony).
+- Publication : ffa9bd50 + 5dda6784 (FR), b0462cf1 + 54dcc9a2 (EN) ; pages build and deployment success (FR et EN).
+- Stats (guide_events_reel, hors Cannes) : 24 h 33 vues dont 0 Google, 0 clic ; 7 j 136 vues dont 10 Google, 4 clics. Top 7 j : accueil 9, cote-d-azur-25-decembre-1er-janvier 6, noel-a-paris 6, ou-skier-a-noel-2026 3, reveillon-cote-d-azur 3. Pages « sur place » : 35 vues en 7 j. Vues Google en baisse (26 → 10 sur 7 j glissants depuis le 13/12).
+- Place (15/12 2 h 25) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 618 Mo / 453 Mo ; base Supabase 112 Mo.
+- Pages créées ce passage : 1.
+- RESTE À FAIRE : bascule des prix IDFM après le 1/01/2027 ; bilan stations après le 19/12 ; chiffres des pages train (service du 13/12) ; Cité du Vin le 1/01 ; marché de Vintimille 25/12 et 1/01 ; ZOU 655 dimanche ; ligne 8 Biarritz ; Altibus Moûtiers ; ligne 11 Ajaccio ; Saint-Malo pluie ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : + FR idees/que-faire-a-rouen-quand-il-pleut (+ réindexer normandie/rouen) ; EN ideas/rouen-rainy-day (+ normandy/rouen).
