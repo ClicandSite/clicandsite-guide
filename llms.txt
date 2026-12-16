@@ -251,7 +251,7 @@ Guide indépendant rédigé par l’équipe Clic&Site. Dates, prix et horaires s
 - [Montgenèvre : skier entre la France et l’Italie](https://clicandsite.fr/alpes/montgenevre/): Montgenèvre ouvre le 28 novembre 2026, jusqu’au 17 avril 2027. Forfait 45,50 € puis 56 € la journée, Voie Lactée avec l’Italie.
 - [Méribel : au cœur des 3 Vallées](https://clicandsite.fr/alpes/meribel/): Méribel 2026-2027 : ouverture le 5 décembre, prix du forfait 3 Vallées, chalets en bois et pierre, accès en train par Moûtiers.
 - [Serre Chevalier : forêts de mélèzes et soleil du Sud](https://clicandsite.fr/alpes/serre-chevalier/): Serre Chevalier 2026-2027 : ouverture du 5 décembre au 18 avril, prix des forfaits saison et séjour, forêts de mélèzes, Grands Bains et accès en train.
-- [SuperDévoluy : le grand domaine familial du Dévoluy](https://clicandsite.fr/alpes/superdevoluy/): SuperDévoluy et La Joue du Loup ouvrent le 12 décembre 2026, jusqu’au 11 avril 2027. Forfait : 46 € la journée, 39 € réduit, 226 € les 6 jours.
+- [SuperDévoluy : le grand domaine familial du Dévoluy](https://clicandsite.fr/alpes/superdevoluy/): SuperDévoluy et La Joue du Loup sont ouvertes, jusqu’au 11 avril 2027. Forfait : 46 € la journée, 39 € réduit, 226 € les 6 jours.
 - [Tignes : ski sur glacier et neige garantie](https://clicandsite.fr/alpes/tignes/): Tignes 2026-2027 : ouverture dès le 21 novembre, prix du forfait Tignes-Val d’Isère, glacier de la Grande Motte, navettes et accès en train.
 - [Val Thorens : la plus haute station d’Europe](https://clicandsite.fr/alpes/val-thorens/): Val Thorens ouvre le 21 novembre 2026 et ferme début mai 2027. Forfait 66,10 € puis 73,50 € la journée, 3 Vallées 84,20 €, accès en train par Moûtiers.
 - [Val d’Isère : ski dans le domaine Tignes-Val d’Isère](https://clicandsite.fr/alpes/val-d-isere/): Val d’Isère 2026-2027 : prix du forfait Tignes-Val d’Isère, ouverture le 28 novembre, la Face de Bellevarde, car depuis Bourg-Saint-Maurice.
@@ -262,8 +262,8 @@ Guide indépendant rédigé par l’équipe Clic&Site. Dates, prix et horaires s
 - [Belle-Île-en-Mer, la plus grande île bretonne](https://clicandsite.fr/bretagne/belle-ile/): Visiter Belle-Île-en-Mer : bateau depuis Quiberon, aiguilles de Port-Coton peintes par Monet, Sauzon et citadelle Vauban. Accès et conseils.
 - [Cancale, la capitale de l’huître](https://clicandsite.fr/bretagne/cancale/): Visiter Cancale, près de Saint-Malo : le marché aux huîtres ouvert tous les jours, le port de la Houle, la pointe du Grouin et le GR34.
 - [Carnac, la cité des menhirs](https://clicandsite.fr/bretagne/carnac/): Visiter Carnac : les alignements de menhirs du Ménec, de Kermario et de Kerlescan, la Maison des mégalithes, les plages et le golfe du Morbihan tout proche.
-- [Concarneau, la Ville Close au milieu du port](https://clicandsite.fr/bretagne/concarneau/): Visiter Concarneau dans le Finistère : la Ville Close sur son îlot fortifié, le tour des remparts, le musée de la Pêche, le port de pêche et le Marinarium.
-- [Dinan, la ville médiévale au-dessus de la Rance](https://clicandsite.fr/bretagne/dinan/): Visiter Dinan en Bretagne : la vieille ville et ses maisons à colombages, la rue du Jerzual, les remparts, la tour de l’Horloge et le port sur la Rance.
+- [Concarneau, la Ville Close au milieu du port](https://clicandsite.fr/bretagne/concarneau/): La Ville Close est gratuite toute l’année. Bus 4 depuis Rosporden à 1 €, parking gratuit de septembre à juin, musée de la Pêche et Noël 2026.
+- [Dinan, la ville médiévale au-dessus de la Rance](https://clicandsite.fr/bretagne/dinan/): Dinan en hiver : château ouvert du mardi au dimanche (9 €), tour de l’Horloge fermée, marché de Noël jusqu’au 23 décembre, car depuis Saint-Malo à 3 €.
 - [La pointe du Raz, le bout du monde breton](https://clicandsite.fr/bretagne/pointe-du-raz/): Visiter la pointe du Raz, Grand Site de France dans le Finistère : le sentier jusqu’à la pointe, l’île de Sein, la baie des Trépassés et la pointe du Van.
 - [La presqu’île de Quiberon](https://clicandsite.fr/bretagne/quiberon/): Visiter la presqu’île de Quiberon, dans le Morbihan : la côte sauvage, les plages de la baie, les conserveries de sardines et les bateaux pour Belle-Île.
 - [Le GR34, le sentier des douaniers](https://clicandsite.fr/bretagne/gr34-sentier-des-douaniers/): Le GR34, sentier des douaniers : plus de 2 000 km du Mont-Saint-Michel à Saint-Nazaire. Nos plus belles portions.
@@ -271,7 +271,7 @@ Guide indépendant rédigé par l’équipe Clic&Site. Dates, prix et horaires s
 - [Ploumanac’h, sur la Côte de Granit Rose](https://clicandsite.fr/bretagne/ploumanach/): Visiter Ploumanac’h et la Côte de Granit Rose : les chaos de rochers roses, le phare de Mean Ruz, Perros-Guirec, Trégastel et les Sept-Îles.
 - [Quimper, au cœur de la Cornouaille](https://clicandsite.fr/bretagne/quimper/): Visiter Quimper, capitale de la Cornouaille : la cathédrale Saint-Corentin, la vieille ville et ses maisons à colombages, les passerelles fleuries de l’Odet.
 - [Rennes, la capitale de la Bretagne](https://clicandsite.fr/bretagne/rennes/): Visiter Rennes, capitale de la Bretagne : le Parlement de Bretagne, les maisons à pans de bois, le marché des Lices et le parc du Thabor.
-- [Saint-Malo, la cité corsaire](https://clicandsite.fr/bretagne/saint-malo/): Visiter Saint-Malo : le tour des remparts, la ville close Intra-Muros, le Grand Bé et le Fort National à marée basse, la plage du Sillon.
+- [Saint-Malo, la cité corsaire](https://clicandsite.fr/bretagne/saint-malo/): Grand Bé à pied : basse mer à 14 h 47 le 25 décembre 2026. Remparts gratuits, marché de Noël ouvert le 25, patinoire à 9 € et conseils de visite.
 
 ## L’Aquitaine, des vignes de Bordeaux aux châteaux de la Dordogne
 
@@ -302,7 +302,7 @@ Guide indépendant rédigé par l’équipe Clic&Site. Dates, prix et horaires s
 - [Les Baux-de-Provence et les Carrières des Lumières](https://clicandsite.fr/provence/baux-de-provence/): Les Baux-de-Provence : village perché, château et Carrières des Lumières, avec Picasso et Frida Kahlo jusqu’au 3 janvier 2027, plein tarif 16,50 €.
 - [Les calanques de Cassis](https://clicandsite.fr/provence/calanques/): Visiter les calanques de Cassis : Port-Miou, Port-Pin et En-Vau, la randonnée depuis Cassis, les sorties en bateau toute l’année et nos conseils pour l’hiver.
 - [L’Isle-sur-la-Sorgue, la Venise du Comtat](https://clicandsite.fr/provence/isle-sur-la-sorgue/): Visiter L’Isle-sur-la-Sorgue : la ville entourée par la Sorgue, ses roues à aubes, ses antiquaires et son grand marché du dimanche.
-- [Marseille, du Vieux-Port à la Bonne Mère](https://clicandsite.fr/provence/marseille/): Visiter Marseille : Notre-Dame de la Garde, le Vieux-Port, le Panier, le MuCEM et le château d’If, avec les horaires.
+- [Marseille, du Vieux-Port à la Bonne Mère](https://clicandsite.fr/provence/marseille/): Marseille en décembre : drones le 20 au Vieux-Port, foire aux santons, patinoire gratuite. Château d’If à 7 €, fermé le lundi. Bonne Mère gratuite.
 - [Roussillon et le sentier des ocres](https://clicandsite.fr/provence/roussillon/): Visiter Roussillon, dans le Luberon : le sentier des ocres (3,50 €), le village aux façades colorées, l’écomusée de l’ocre.
 
 ## La Corse, l’île de Beauté entre citadelles et eaux turquoise
