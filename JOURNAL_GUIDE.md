@@ -1198,3 +1198,25 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Place (15/12 soir) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 618 Mo / 453 Mo ; base Supabase 112 Mo.
 - Pages créées ce passage : 1 (4 le 15/12).
 - RESTE À FAIRE : Lascaux les 25/12 et 1/01 (lascaux.fr) ; idée : même page pour la Normandie (abbaye du Mont-Saint-Michel fermée les deux jours, Mémorial de Caen, Deauville…) ; bascule des prix IDFM après le 1/01/2027 ; bilan stations après le 19/12 ; chiffres des pages train (service du 13/12) ; Cité du Vin le 1/01 ; Cosquer en janvier 2027 ; marché de Vintimille 25/12 et 1/01 ; ZOU 655 dimanche ; ligne 8 Biarritz ; Altibus Moûtiers ; ligne 11 Ajaccio ; Saint-Malo pluie ; horaires 2027 de Chenonceau ; LUMA : tarif dès janvier ; programme 9 ; nouveau relevé GSC ; Search Console (Anthony) : + FR idees/dordogne-25-decembre-1er-janvier (+ réindexer idees/stations-de-ski-ouvertes) ; EN ideas/dordogne-christmas-day-new-years-day (+ ideas/ski-resort-opening-dates).
+
+## 16/12/2026 (1 h 47) — passe automatique
+- ALERTE GOOGLE : vues venant de Google (hors Cannes) ~7,5 par jour du 30/11 au 8/12 (12 le 7/12), puis 2, 2, 0, 0, 1, 0, 1 du 9 au 15/12. Cela coïncide avec la mise à jour anti-spam de Google de décembre 2026 (8/12 8 h 29 UTC → 9/12 12 h 45 UTC ; seroundtable.com, keywordseverywhere.com). Lien probable, NON prouvé (petits volumes). Contrôlé dans les dépôts, rien d'anormal : canonical exacts, sitemap complet (347/347), robots.txt ouvert, aucun noindex imprévu, déploiements OK ; site en ligne non vérifiable d'ici. Une mise à jour principale (« core update ») est annoncée pour décembre, pas commencée au 13/12 d'après les suivis.
+  - À FAIRE par Anthony, Search Console : « Actions manuelles », « Performances » avant / après le 8/12, « Pages » (indexées / non indexées).
+  - CE PASSAGE : 0 nouvelle page par prudence, en attendant ce relevé. Pages créées depuis le relevé du 06/12 : 66.
+- Garde-fou : dernier relevé GSC du 06/12 (204 / 82, 29 %) a 10 jours → réduction.
+- controle.py : 0 erreur FR et EN avant et après ; 0 page en débordement mobile sur 694.
+- ENRICHI Normandie FR + EN, aucune nouvelle adresse (normandie_noel_1216n.py, sources en tête ; liens normandie_noel_1216n_links.py) :
+  - hub normandie : tableau « 25 décembre et 1er janvier » (marchés de Honfleur 11-18 h et Trouville 11 h 30-20 h 30 ouverts ; expo du Havre 15-19 h ; musées fermés).
+  - mont-saint-michel : section Noël (Traces de Géants 18 h-minuit gratuit, balades contées, marées du 25 au 27/12 coef. 96-99), FAQ 25 décembre, description.
+  - plages-du-debarquement : tableau des musées en décembre / janvier (7 sites, fermetures, prix), FAQ, titre FR. Arromanches le 1/01 : non précisé (notation ambiguë de l'OT).
+  - caen, bayeux, honfleur, trouville, deauville : 1 FAQ chacune ; horaires d'hiver du Mémorial, du musée de la bataille de Normandie, du musée Boudin ; Naturospace fermé jusqu'au 6/02/2027.
+  - 2 FAQ en double retirées (horaires de l'abbaye ; cimetière américain) ; descriptions FR tronquées corrigées (Bayeux, Deauville).
+  - Liens depuis 6 pages idées par langue.
+- Saison (vérif. complète) : CORRIGÉ Saint-Lary (page, calendrier, FR + EN) : « aucune piste ouverte au soir du 13 » était trompeur, le bulletin du soir est édité station fermée ; celui du 15/12 19 h 30 prévoit 3 pistes sur 59 (altiservice.com). Carnaval de Nice et Fête du Citron : pages conformes (nicepremium.fr, fete-du-citron.com). Autres stations : rien de plus récent que le 11/12 (guide-ski.fr 19-20/12 illisible).
+- Non retenu : Utah Beach et Cité de la Mer les jours fériés (non précisé) ; marché du Havre les 25/12 et 1/01 (annoncé 7 j/7, pas confirmé).
+- OBJECTIF 1 : gsc_cibles.md épuisé → nouveau relevé GSC nécessaire (Anthony).
+- Publication : d5b70aa6 + 0eb2ae05 (FR), ddd26c30 + b55ac026 (EN).
+- Stats (hors Cannes, hors robots) : 24 h 12 vues dont 2 Google, 0 clic ; 7 j 105 vues (149 brutes) dont 7 Google, 4 clics. Top 7 j : accueil 9, noel-a-paris 7, cote-d-azur-25-decembre-1er-janvier 4, ou-skier-a-noel-2026 3. Pages « sur place » : 30 vues en 7 j.
+- Place (16/12) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 618 Mo / 453 Mo ; base Supabase 112 Mo.
+- Pages créées ce passage : 0.
+- RESTE À FAIRE : relevé Search Console ; tant que la chute n'est pas expliquée, préférer l'enrichissement ; fusionner les FAQ « Que voir à X ? » / « Que voir près de X ? » trop proches (Châtelet, Batignolles, Buttes-Chaumont…) ; Lascaux les 25/12 et 1/01 ; bilan stations après le 19/12 ; prix IDFM après le 1/01/2027 ; chiffres des pages train ; Cité du Vin le 1/01 ; Cosquer janvier 2027 ; Vintimille 25/12 et 1/01 ; ZOU 655 dimanche ; ligne 8 Biarritz ; Altibus Moûtiers ; ligne 11 Ajaccio ; Saint-Malo pluie ; Chenonceau 2027 ; programme 9 ; Search Console : réindexer FR normandie, normandie/mont-saint-michel, normandie/plages-du-debarquement ; EN normandy, normandy/mont-saint-michel, normandy/plages-du-debarquement.
