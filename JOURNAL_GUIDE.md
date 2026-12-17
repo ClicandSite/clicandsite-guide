@@ -1321,3 +1321,23 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Place (17/12 matin) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 620 Mo / 455 Mo ; base Supabase 112 Mo.
 - Pages créées ce passage : 0 (0 depuis minuit).
 - RESTE À FAIRE : réservations du Carnaval de Nice et tribunes (début janvier), puis les reporter dans la Saint-Valentin ; après le 19/12 retirer Olentzero (Sare, Ainhoa) ; après le 3/01 retirer les sections « fêtes » (dont Belle-Île, Vannes) ; bilan stations après le 19/12 ; même enrichissement pour Cap Corse, Corte, Figeac, Ploumanac'h, pointe du Raz, La Grave, Lourdes ; + liste du passage de 1 h 47 ; Search Console : relevé, puis réindexer FR cote-d-azur/fete-du-citron-menton, idees/saint-valentin-2027, idees/que-faire-a-nice-quand-il-pleut, bretagne/belle-ile, bretagne/golfe-du-morbihan, pays-basque/sare, pays-basque/hendaye ; EN french-riviera/lemon-festival-menton, ideas/valentines-day-2027, ideas/nice-rainy-day, brittany/belle-ile, brittany/golfe-du-morbihan, basque-country/sare, basque-country/hendaye.
+
+## 17/12/2026 (13 h 47) — passe automatique
+- Garde-fou : dernier relevé GSC du 06/12 (204 / 82, 29 %) a 11 jours, 66 pages créées depuis → réduction à 1-2 pages. CE PASSAGE : 1 nouvelle page (FR + EN) + enrichissement.
+- Clones en HEAD détaché et superficiels → git checkout -B main origin/main, fetch --unshallow. controle.py : 0 erreur FR et EN avant et après ; 0 débordement mobile sur les pages vérifiées ; FAQ visible = JSON-LD ; aucun lien partenaire supprimé, les 3 de la nouvelle page viennent des pages Louvre, Orsay et tour Eiffel.
+- CRÉÉ : idees/musees-nocturnes-paris + ideas/paris-museums-open-late (nocturnes par soir, soirées gratuites, pièges des fêtes). 6 liens entrants par langue, carte Idées, sitemap. Script nocturnes_paris_1217a.py (sources en tête).
+- CORRIGÉ / ENRICHI, FR + EN :
+  - Louvre et Invalides : le premier vendredi de janvier 2027 est le 1er janvier (fermé) → prochaine soirée gratuite du Louvre le 5/02 ; Louvre fermé dès 17 h les 24 et 31/12, réservation obligatoire du 19/12 au 4/01 (louvre.fr). Repris dans Paris 25 décembre.
+  - Tuileries : 23 h 30 → 23 h 45 (paris.fr), 3 pages FR, 2 pages EN.
+  - idees/marches-de-noel-france : tableau « ouverts après le 25 décembre » (15 lignes), 2 FAQ, titre.
+  - stations-de-ski-ouvertes : Massif central (Super-Besse, Mont-Dore, Chastreix, Lioran : 19/12 annoncé, neige rare).
+  - pyrenees/lourdes : messes des 24 et 25/12, chapelet aux flambeaux d'hiver 20 h 30, château fort (fermé du 4 au 31/01/2027), animations, 2 FAQ, titre ; 4 liens entrants (lourdes_1217a.py).
+- Ski : lejournaltoulousain.fr (16/12) et bulletindescommunes.net (13/12) ne changent rien aux Pyrénées ni aux Alpes ; guide-ski.fr toujours en erreur ; article France 3 Auvergne illisible (titre seul).
+- Non retenu ou à surveiller : nocturnes d'Orsay et du quai Branly les jeudis 24 et 31/12 (rien de publié, dit dans la page) ; Fondation Cartier, Maillol, Jacquemart-André, Atelier des Lumières (sources contradictoires) ; marché des Champs-Élysées : horaires du 25 non publiés ; Toulouse et Bordeaux : horaires du 25 à confirmer.
+- STATISTIQUES, À SAVOIR : du 14 au 16/12, 49 vues sont venues d'un robot (une vue par adresse sans « / » final, ex. /bordeaux-to-arcachon-train, villes du monde entier) ; ces adresses n'existent pas et aucun lien du site n'y mène. Filtrer avec path ~ '/$'.
+- OBJECTIF 1 : « nocturne orsay » et « nocturne orsay jeudi » traités ; reste épuisé → nouveau relevé GSC nécessaire (Anthony).
+- Publication : 620ebdea + 268ec285, 3ad3e50a + d6f468ea (FR) ; 06f974bb + 201d3079, 13fb270b + 2457ce35 (EN). Déploiements en success.
+- Stats (hors Cannes, hors robots, hors adresses inexistantes) : 24 h 15 vues dont 0 Google, 0 clic ; 7 j 91 vues dont 4 Google, 4 clics. Top 7 j : accueil 8, noel-a-paris 6, cote-d-azur-25-decembre-1er-janvier 5. Pages idées : 40 vues en 7 j.
+- Place (17/12 après-midi) : sites publiés FR 454 Mo / EN 431 Mo ; dépôts 618 Mo / 455 Mo ; base Supabase 112 Mo.
+- Pages créées ce passage : 1 par langue (1 depuis minuit ; 67 depuis le relevé du 06/12).
+- RESTE À FAIRE : après le 3/01, retirer des nocturnes, du Louvre et de Lourdes les infos de fêtes ; après le 5/02, la mention du premier vendredi ; tarifs 2027 de la tour Eiffel à partir du 11/01 (PDF officiel) ; même enrichissement pour La Grave, pointe du Raz, Cap Corse, Corte, Figeac, Ploumanac'h ; bilan stations après le 19/12 ; + listes des passages de 1 h 47 et 7 h 47 ; Search Console : relevé, puis indexer FR idees/musees-nocturnes-paris, idees/marches-de-noel-france, pyrenees/lourdes, paris/louvre ; EN ideas/paris-museums-open-late, ideas/christmas-markets-france, pyrenees/lourdes, paris/louvre.
