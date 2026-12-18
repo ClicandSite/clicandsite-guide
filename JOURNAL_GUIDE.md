@@ -1385,3 +1385,17 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Place (18/12 matin) : sites publiés FR 455 Mo / EN 431 Mo ; dépôts 619 Mo / 455 Mo ; base Supabase 112 Mo.
 - Pages créées ce passage : 1 par langue (2 le 18/12 ; 70 depuis le relevé du 06/12).
 - RESTE À FAIRE : après le 3/01 mettre à jour la page Pays basque (fêtes finies) ; horaires du 1/01 de la Cité de l'Océan ; + listes des passages précédents ; Search Console : relevé, puis indexer FR idees/pays-basque-25-decembre-1er-janvier, pays-basque/biarritz ; EN ideas/basque-country-christmas-day-new-years-day, basque-country/biarritz.
+
+## 18/12/2026 (13 h 47) — passe automatique
+- Garde-fou : dernier relevé GSC du 06/12 (204 / 82, 29 %) a 12 jours, 70 pages créées depuis → réduction à 1-2 pages. CE PASSAGE : 1 nouvelle page (FR + EN).
+- Clones en HEAD détaché et superficiels → checkout -B main origin/main, fetch --unshallow. controle.py : 0 erreur FR et EN avant et après publication ; 0 débordement mobile sur la nouvelle page ; aucun lien partenaire supprimé ni créé (la carte d'activité vient de stations-de-ski-ouvertes / ski-resort-opening-dates, liens GYG aiguille-du-midi-l117540 et Viator Chamonix d24269).
+- CRÉÉ : idees/que-faire-a-chamonix-sans-skier + ideas/chamonix-without-skiing (tableau selon la météo, Aiguille du Midi rouverte le 19/12 8 h 10-16 h 30 / 83 €, Montenvers 10 h-16 h / 49,70 €, Brévent 43 €, piscine Richard Bozon 6,80 € fermée le 25/12, musée du Mont-Blanc mer.-dim. 12 €, musée des Cristaux 8 €, village de Noël 17/12-4/01 + patinoire 14 h-20 h, parade du 24/12 17 h 30). 5 liens entrants par langue (Chamonix, stations ouvertes, où skier à Noël, vacances de Noël, prix des forfaits), carte Idées, sitemap ; FAQ « que faire sans skier » ajoutée sur alpes/chamonix + EN. Script chamonix_sans_ski_1218a.py (sources en tête).
+- Bretagne « 25 décembre / 1er janvier » écartée : Grand Aquarium et lieux de Saint-Malo/Rennes sans horaires d'hiver publiés (fiches arrêtées au 30/09/2026).
+- Non retenu : patinoire Richard Bozon (fiche officielle « fermé du 14/12 au 7/03 ») ; horaires du lundi au musée du Mont-Blanc (brochure et fiche OT divergent → seulement mer.-dim. écrit).
+- Ski (rapide) : guide-ski.fr (MAJ 16/12) et recherche du jour : aucun nouveau report nommé pour le 19/12.
+- OBJECTIF 1 : relevé GSC épuisé → nouveau relevé nécessaire (Anthony).
+- Publication : a9486aa0 + 01e45ec3 (FR), a68dc427 + ffe25a51 (EN).
+- Stats (hors Cannes, hors robots, adresses en « / ») : 24 h 13 vues dont 1 Google, 0 clic ; 7 j 100 vues dont 4 Google, 4 clics. Top 7 j : accueil 10, noel-a-paris 6, cote-d-azur-25-decembre-1er-janvier 5, eiffel-tower 4, ou-skier-a-noel-2026 3. Pages idées : 44 vues en 7 j.
+- Place (18/12 après-midi) : sites publiés FR 455 Mo / EN 431 Mo ; dépôts 619 Mo / 455 Mo ; base Supabase 112 Mo.
+- Pages créées ce passage : 1 par langue (3 le 18/12 ; 71 depuis le relevé du 06/12).
+- RESTE À FAIRE : après le 4/01 retirer le village de Noël et la parade de la page Chamonix sans skier ; après le 5/02 nouveaux horaires du Brévent ; tarifs du musée du Mont-Blanc 2027 ; + listes des passages précédents ; Search Console : relevé, puis indexer FR idees/que-faire-a-chamonix-sans-skier, alpes/chamonix ; EN ideas/chamonix-without-skiing, french-alps/chamonix.
