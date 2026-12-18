@@ -1371,3 +1371,17 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Place (18/12) : sites publiés FR 455 Mo / EN 431 Mo ; dépôts 618 Mo / 455 Mo ; base Supabase 112 Mo.
 - Pages créées ce passage : 1 par langue (1 le 18/12 ; 69 depuis le relevé du 06/12).
 - RESTE À FAIRE : après le 27/12 retirer les marchés de Rouen/Caen de la page Normandie, après le 3/01 la mettre à jour (Mont et Merveilles fini) ; nouvelle date de Lans-en-Vercors, Grand Serre, Ballon d'Alsace ; bilan stations après le 19/12 ; horaires des jours fériés du Gros-Horloge et du musée des Beaux-Arts de Rouen ; + listes des passages du 17/12 ; Search Console : relevé, puis indexer FR idees/normandie-25-decembre-1er-janvier, idees/stations-de-ski-ouvertes ; EN ideas/normandy-christmas-day-new-years-day, ideas/ski-resort-opening-dates.
+
+## 18/12/2026 (7 h 47) — passe automatique
+- Garde-fou : dernier relevé GSC du 06/12 (204 / 82, 29 %) a 12 jours, 69 pages créées depuis → réduction à 1-2 pages. CE PASSAGE : 1 nouvelle page (FR + EN) + une FAQ.
+- Clones superficiels → fetch --unshallow. controle.py : 0 erreur FR et EN avant et après ; aucun lien partenaire supprimé (les 3 de la nouvelle page viennent des pages Biarritz, Bayonne, Saint-Jean-de-Luz).
+- CRÉÉ : idees/pays-basque-25-decembre-1er-janvier + ideas/basque-country-christmas-day-new-years-day (tableau ouvert/fermé, village de Noël de Biarritz dès 15 h les 25 et 1er, projections 18 h 30-22 h du 19/12 au 3/01, Aquarium fermé le 25 mais ouvert le 1er 9 h 30-19 h, Cité de l'Océan fermée le 25 (1er non publié, fermeture 4-29/01), phare fermé 21, 24, 25/12 et 1/01, bain de midi d'Anglet le 1/01, Noël à Bayonne 27/11-3/01 (horaires non publiés), musées de Bayonne et grottes de Sare fermés). Sources : tourisme64.com (Aquarium, Cité, phare), evous.fr 28/11/2026 (Biarritz en lumières), guide-du-paysbasque.com (Bayonne, Anglet, Cité). 8 liens entrants par langue, carte Idées, sitemap. Scripts paysbasque_feries_1218m.py et _links.py.
+- ENRICHI : FAQ « phare de Biarritz pendant les vacances de Noël » (pays-basque/biarritz + EN).
+- Ski (rapide) : rien de plus récent que le 17/12 (lechotouristique.com 14/12 : la plupart des Pyrénées visent le 19/12).
+- Non retenu : marché de Noël de Saint-Jean-de-Luz 2026 (fiche close, pas d'horaires) ; horaires des 25/12 et 1/01 de Noël à Bayonne.
+- OBJECTIF 1 : relevé GSC épuisé → nouveau relevé nécessaire (Anthony).
+- Publication : 70800440 + d704f0d6 (FR), bca392d1 + 1a8a19d4 (EN). Déploiements en success.
+- Stats (hors Cannes, hors robots, adresses en « / ») : 24 h 9 vues dont 1 Google, 0 clic ; 7 j 94 vues dont 4 Google, 4 clics. Top 7 j : accueil 9, noel-a-paris 6, cote-d-azur-25-decembre-1er-janvier 5, eiffel-tower 4. Pages idées : 42 vues en 7 j.
+- Place (18/12 matin) : sites publiés FR 455 Mo / EN 431 Mo ; dépôts 619 Mo / 455 Mo ; base Supabase 112 Mo.
+- Pages créées ce passage : 1 par langue (2 le 18/12 ; 70 depuis le relevé du 06/12).
+- RESTE À FAIRE : après le 3/01 mettre à jour la page Pays basque (fêtes finies) ; horaires du 1/01 de la Cité de l'Océan ; + listes des passages précédents ; Search Console : relevé, puis indexer FR idees/pays-basque-25-decembre-1er-janvier, pays-basque/biarritz ; EN ideas/basque-country-christmas-day-new-years-day, basque-country/biarritz.
