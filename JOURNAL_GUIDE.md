@@ -1399,3 +1399,17 @@ Extraire toutes les pages de `main` en données, écrire un `build.py` unique qu
 - Place (18/12 après-midi) : sites publiés FR 455 Mo / EN 431 Mo ; dépôts 619 Mo / 455 Mo ; base Supabase 112 Mo.
 - Pages créées ce passage : 1 par langue (3 le 18/12 ; 71 depuis le relevé du 06/12).
 - RESTE À FAIRE : après le 4/01 retirer le village de Noël et la parade de la page Chamonix sans skier ; après le 5/02 nouveaux horaires du Brévent ; tarifs du musée du Mont-Blanc 2027 ; + listes des passages précédents ; Search Console : relevé, puis indexer FR idees/que-faire-a-chamonix-sans-skier, alpes/chamonix ; EN ideas/chamonix-without-skiing, french-alps/chamonix.
+
+## 18/12/2026 (19 h 47) — passe automatique
+- Garde-fou : dernier relevé GSC du 06/12 (204 / 82, 29 %) a 12 jours, 71 pages créées depuis → réduction à 1-2 pages. Mise à jour principale de Google toujours en cours (fin prévue 23-30/12). CE PASSAGE : 1 nouvelle page (FR + EN) + 1 correction.
+- Clones en HEAD détaché et superficiels → fetch --unshallow, checkout -B main origin/main. controle.py : 0 erreur FR et EN avant et après ; aucun lien partenaire supprimé ni créé (GYG ajaccio-l1535 et Viator d4192-152641P1 repris de corse/ajaccio).
+- CRÉÉ (programme 7, Ajaccio) : idees/que-faire-a-ajaccio-quand-il-pleut + ideas/ajaccio-rainy-day (palais Fesch 9 h-17 h tous les jours de nov. à avril, fermé 25/12, 1/01 et 1-15/01, 9 € selon musee-fesch.com / 10 € selon l'OT, divergence dite dans la page ; maison Bonaparte oct.-mars mar.-dim. 10 h 30-12 h 30 et 13 h 15-16 h 30, 10 €, gratuit UE < 26 ans et 1er dimanche ; marché et halle gourmande mar.-dim. matin, fermé lundi, 25/12, 1/01 ; marché de Noël place Campinchi jusqu'au 24/12, patinoire ; concerts Saint-Roch 23 et 30/12 ; tableau par jour). 5 liens entrants par langue (Ajaccio, train corse, Corte, Piana, Bonifacio), carte Idées, sitemap. Scripts pluie_ajaccio_1218s.py et _links.py (sources en tête).
+- CORRIGÉ : maison Bonaparte 7 € → 10 € sur corse/ajaccio et corsica/ajaccio (infos pratiques + FAQ + JSON-LD), source musees-nationaux-malmaison.fr.
+- Non retenu : horaires du Naporama (source de 2025 seulement) ; ouverture de la maison Bonaparte les 25/12 et 1/01 (non publiée) ; heure d'ouverture du marché (7 h ou 9 h selon la même page OT) ; musée A Bandera (pas de source officielle à jour).
+- Ski (rapide) : pas revérifié à ce passage (rien de nouveau attendu avant les ouvertures du 19/12) → bilan au passage de 1 h 47.
+- OBJECTIF 1 : relevé GSC épuisé → nouveau relevé nécessaire (Anthony).
+- Publication : 04678c1a + 4ec25c51 (FR), 0fceb67f + 69331e53 (EN). Déploiements en success.
+- Stats (hors Cannes, hors robots, adresses en « / ») : 24 h 12 vues dont 1 Google, 0 clic ; 7 j 100 vues dont 4 Google, 4 clics. Top 7 j : accueil 10, noel-a-paris 6, cote-d-azur-25-decembre-1er-janvier 5, eiffel-tower 4, basel-mulhouse-airport-to-colmar 3. Pages idées : 45 vues en 7 j.
+- Place (18/12 soir) : sites publiés FR 455 Mo / EN 431 Mo ; dépôts 619 Mo / 455 Mo ; base Supabase 112 Mo.
+- Pages créées ce passage : 1 par langue (4 le 18/12 ; 72 depuis le relevé du 06/12).
+- RESTE À FAIRE : après le 24/12 retirer le marché de Noël d'Ajaccio, après le 30/12 les concerts, après le 15/01 la fermeture annuelle du palais Fesch ; Bastia « quand il pleut » ou « le dimanche » (programme 7) ; bilan stations après le 19/12 ; + listes des passages précédents ; Search Console : relevé, puis indexer FR idees/que-faire-a-ajaccio-quand-il-pleut, corse/ajaccio ; EN ideas/ajaccio-rainy-day, corsica/ajaccio.
