@@ -43,3 +43,24 @@
   });
   document.addEventListener('keydown',function(e){ if(e.key==='/'&&p.hidden&&!/input|textarea/i.test((e.target.tagName||''))){e.preventDefault();open();} });
 })();
+
+/* Bandeau « Bonnes fêtes » : affiché jusqu'au 6 janvier 2027 inclus, se retire tout seul ensuite */
+(function(){
+  try {
+    if (new Date() >= new Date('2027-01-07T00:00:00+01:00')) return;
+    try { if (sessionStorage.getItem('cs-fetes') === '0') return; } catch (e) {}
+    var en = (document.documentElement.lang || '').slice(0,2) === 'en';
+    var t = en ? 'Clic&Site wishes you a wonderful holiday season and a happy 2027 ✨'
+               : 'Clic&Site vous souhaite de très belles fêtes de fin d’année et une belle année 2027 ✨';
+    var b = document.createElement('div');
+    b.className = 'cs-fetes'; b.setAttribute('role', 'note');
+    b.innerHTML = '<span>🎄 ' + t + '</span><button type="button" aria-label="' + (en ? 'Close' : 'Fermer') + '">×</button>';
+    var s = document.createElement('style');
+    s.textContent = '.cs-fetes{position:relative;z-index:60;display:flex;align-items:center;justify-content:center;gap:.75rem;padding:.55rem 2.6rem;background:#13324b;color:#fff;font:500 .95rem/1.35 "Public Sans",system-ui,sans-serif;text-align:center;border-bottom:2px solid #e0a243}'
+      + '.cs-fetes button{position:absolute;right:.6rem;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:1.4rem;line-height:1;cursor:pointer;padding:.2rem .45rem;opacity:.8}.cs-fetes button:hover{opacity:1}'
+      + '@media(max-width:560px){.cs-fetes{font-size:.85rem;padding:.5rem 2.3rem}}';
+    document.head.appendChild(s);
+    b.querySelector('button').addEventListener('click', function(){ b.remove(); try { sessionStorage.setItem('cs-fetes', '0'); } catch (e) {} });
+    document.body.insertBefore(b, document.body.firstChild);
+  } catch (e) {}
+})();
