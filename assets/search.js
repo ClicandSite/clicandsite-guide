@@ -62,5 +62,9 @@
     document.head.appendChild(s);
     b.querySelector('button').addEventListener('click', function(){ b.remove(); try { sessionStorage.setItem('cs-fetes', '0'); } catch (e) {} });
     document.body.insertBefore(b, document.body.firstChild);
+    var top = document.querySelector('header.top');
+    function place(){ if (top && getComputedStyle(top).position === 'absolute') top.style.top = (b.isConnected ? b.offsetHeight : 0) + 'px'; }
+    place(); window.addEventListener('resize', place);
+    b.querySelector('button').addEventListener('click', function(){ if (top) top.style.top = ''; });
   } catch (e) {}
 })();
