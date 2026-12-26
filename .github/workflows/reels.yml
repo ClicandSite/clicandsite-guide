@@ -1,0 +1,68 @@
+name: reels
+# Fabrique les Reels Instagram en attente (table social_reel_jobs du Supabase Clic&Site)
+# et les dépose dans la branche social-media (reels/<nom>.mp4). Ne touche pas au site.
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [social-media]
+permissions:
+  contents: write
+concurrency:
+  group: reels
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: social-media
+          fetch-depth: 1
+      - name: Fiches en attente
+        id: jobs
+        env:
+          SB: https://avcynjwcyygygkjuxsdt.supabase.co
+          KEY: sb_publishable_fdSM-pnUtZRKX7K6nOf5Ag_i1TQgqLO
+        run: |
+          curl -sf "$SB/rest/v1/social_reel_jobs?status=eq.todo&select=name,spec" -H "apikey: $KEY" -o jobs.json || echo "[]" > jobs.json
+          python3 - <<'PY'
+          import json, os
+          jobs = [j for j in json.load(open("jobs.json")) if not os.path.exists(f"reels/{j['name']}.mp4")]
+          json.dump(jobs, open("todo.json", "w"))
+          print(len(jobs), "Reel(s) à fabriquer")
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"n={len(jobs)}\n")
+          PY
+      - name: Outils
+        if: steps.jobs.outputs.n != '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q pillow
+      - name: Fabrication
+        if: steps.jobs.outputs.n != '0'
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.request
+          for j in json.load(open("todo.json")):
+              n, s = j["name"], j["spec"]
+              d = f"/tmp/{n}"; os.makedirs(d, exist_ok=True)
+              try:
+                  for i, sl in enumerate(s["slides"]):
+                      p = f"{d}/{i}.jpg"; urllib.request.urlretrieve(sl["photo"], p); sl["photo"] = p
+                  if s.get("audio", "").startswith("http"):
+                      a = f"{d}/audio.mp3"; urllib.request.urlretrieve(s["audio"], a); s["audio"] = a
+                  json.dump(s, open(f"{d}/spec.json", "w"))
+                  subprocess.run(["python3", "tools/reel.py", f"{d}/spec.json", f"reels/{n}.mp4"], check=True)
+              except Exception as e:
+                  print("ÉCHEC", n, e)
+          PY
+      - name: Dépôt
+        if: steps.jobs.outputs.n != '0'
+        run: |
+          # garde la branche légère : supprime les vidéos de plus de 12 jours
+          find reels -name '*.mp4' -mtime +12 -delete || true
+          git config user.name "reels-bot"; git config user.email "noreply@github.com"
+          git add -A reels
+          git diff --cached --quiet || (git commit -m "Reels fabriqués automatiquement" && git push origin HEAD:social-media)
