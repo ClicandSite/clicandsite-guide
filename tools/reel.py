@@ -134,9 +134,24 @@ def main(spec_path, out):
         frames = int(d * 30)
         z = "1.0+0.07*on/%d" % frames if i % 2 == 0 else "1.07-0.07*on/%d" % frames
         seg = os.path.join(tmp, f"s{i}.mp4")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", pp, "-i", op, "-filter_complex",
-                        f"[0]scale={int(W*1.12)}:{int(H*1.12)},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps=30[v];[v][1]overlay=0:0,format=yuv420p",
-                        "-t", f"{d}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg], check=True)
+        # zoom lent calculé image par image avec une précision sous-pixel (zoompan arrondit au pixel → image qui tremble)
+        ovr = Image.open(op).convert("RGBA")
+        pw, phh = ph.width, ph.height
+        enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                                "-r", "30", "-i", "-", "-vf", "format=yuv420p", "-c:v", "libx264", "-preset", "veryfast",
+                                "-crf", "18", seg], stdin=subprocess.PIPE)
+        for f in range(frames):
+            t = f / max(frames - 1, 1)
+            t = t * t * (3 - 2 * t)  # départ et arrivée en douceur
+            zz = 1.0 + 0.07 * t if i % 2 == 0 else 1.07 - 0.07 * t
+            bw, bh = pw / zz, phh / zz
+            x0, y0 = (pw - bw) / 2, (phh - bh) / 2
+            fr = ph.transform((W, H), Image.EXTENT, (x0, y0, x0 + bw, y0 + bh), Image.BICUBIC).convert("RGBA")
+            fr.alpha_composite(ovr)
+            enc.stdin.write(fr.convert("RGB").tobytes())
+        enc.stdin.close()
+        if enc.wait() != 0:
+            raise RuntimeError("ffmpeg segment")
         parts.append((seg, d))
     ec = end_card(b, s.get("end", ["", ""]))
     ep = os.path.join(tmp, "end.png"); ec.convert("RGB").save(ep)
